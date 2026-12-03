@@ -23,8 +23,9 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
       - name: Citește recenziile de pe Google Maps
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
         run: node robot.mjs
       - name: Salvează recenziile și semnul
         if: always()
