@@ -1,5 +1,20 @@
 {
- "lastRun": "2026-12-03T17:47:22.820Z",
- "lastNew": 0,
- "error": "locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('button[aria-label*=\"Sortează\"], button[aria-label*=\"Sort\"], button[data-value=\"Sortează\"], button[data-value=\"Sort\"]').first()\n"
+ "lastRun": "2026-12-03T17:52:53.776Z",
+ "lastNew": 5,
+ "lastSeen": 5,
+ "reachedMark": false,
+ "error": null,
+ "mark": {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxVFMyVnlVbGxyZUdWWVNXMTJZVkZLYkVGWmNXYxAB",
+  "date": "2026-12-03",
+  "author": "narcis rotaru"
+ },
+ "runs": [
+  {
+   "at": "2026-12-03T17:52:53.776Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  }
+ ]
 }
