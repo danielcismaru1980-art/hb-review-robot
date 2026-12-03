@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-03T20:08:05.270Z",
- "lastNew": 3,
+ "lastRun": "2026-12-03T22:02:42.969Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
@@ -11,6 +11,12 @@
   "author": "Extherminator Tomelloso"
  },
  "runs": [
+  {
+   "at": "2026-12-03T22:02:42.969Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-03T20:08:05.270Z",
    "new": 3,
