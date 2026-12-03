@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-03T18:00:49.519Z",
- "lastNew": 87,
- "lastSeen": 94,
- "reachedMark": false,
+ "lastRun": "2026-12-03T20:08:05.270Z",
+ "lastNew": 3,
+ "lastSeen": 5,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxVFMyVnlVbGxyZUdWWVNXMTJZVkZLYkVGWmNXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSSGFGbzBWVU5CVlRsUmNERnhXWE5pVUU5MWQyYxAB",
   "date": "2026-12-03",
-  "author": "narcis rotaru"
+  "author": "Extherminator Tomelloso"
  },
  "runs": [
+  {
+   "at": "2026-12-03T20:08:05.270Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-03T18:00:49.519Z",
    "new": 87,
