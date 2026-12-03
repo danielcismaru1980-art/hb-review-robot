@@ -11,7 +11,8 @@ const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8"))
 const reviews = readJson(REV, []);
 const state = readJson(STATE, {});
 const known = new Set(reviews.map(r => r.id));
-const mark = state.mark || null;
+// prima rulare completă citește tot de la data de start; după aceea, doar până la semn
+const mark = state.backfilled ? (state.mark || null) : null;
 const now = new Date();
 
 // data de azi în București
@@ -109,7 +110,7 @@ async function run() {
         found.set(r.id, { ...r, ...(d || { date: today, approx: true }) });
       }
       if (reachedMark || found.size >= maxReviews || oldest > stopAge) break;
-      if (found.size === lastCount) { if (++idle >= 8) break; } else idle = 0;
+      if (found.size === lastCount) { if (++idle >= 10) break; } else idle = 0;
       lastCount = found.size;
       // derulează lista de recenzii
       await page.evaluate(() => {
@@ -120,8 +121,12 @@ async function run() {
         while (p && !/(auto|scroll)/.test(getComputedStyle(p).overflowY)) p = p.parentElement;
         (p || document.scrollingElement).scrollBy(0, 4000);
       });
-      await page.waitForTimeout(1200 + Math.random() * 600);
+      // și cu rotița mouse-ului peste listă, ca un om
+      const box = await page.locator("div[data-review-id]").last().boundingBox().catch(() => null);
+      if (box) { await page.mouse.move(box.x + box.width / 2, Math.max(50, Math.min(box.y + 20, 950))); await page.mouse.wheel(0, 3000); }
+      await page.waitForTimeout(1800 + Math.random() * 800);
     }
+    if (found.size < 15) { try { await page.screenshot({ path: `${DATA}/ultima.jpg`, type: "jpeg", quality: 50 }); } catch {} }
 
     const all = [...found.values()];
     if (!all.length) throw new Error("nu am găsit nicio recenzie pe pagină");
@@ -135,6 +140,7 @@ async function run() {
     const runs = [{ at: now.toISOString(), new: fresh.length, seen: all.length, reachedMark }, ...(state.runs || [])].slice(0, 40);
     fs.writeFileSync(STATE, JSON.stringify({
       lastRun: now.toISOString(), lastNew: fresh.length, lastSeen: all.length, reachedMark, error: null,
+      backfilled: state.backfilled || all.some(r => r.date < CFG.startDate) || found.size >= maxReviews,
       mark: newest ? { id: newest.id, date: newest.date, author: newest.author } : mark, runs,
     }, null, 1));
     try { fs.unlinkSync(`${DATA}/eroare.png`); } catch {}
