@@ -1,16 +1,23 @@
 {
- "lastRun": "2026-12-03T17:57:10.975Z",
- "lastNew": 3,
- "lastSeen": 5,
+ "lastRun": "2026-12-03T18:00:49.519Z",
+ "lastNew": 87,
+ "lastSeen": 94,
  "reachedMark": false,
  "error": null,
- "backfilled": false,
+ "backfilled": true,
  "mark": {
-  "id": "ChdDSUhNMG9nS0VJQ0FnSURYMzVERGtRRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxVFMyVnlVbGxyZUdWWVNXMTJZVkZLYkVGWmNXYxAB",
   "date": "2026-12-03",
-  "author": "Mona Prahoveanu"
+  "author": "narcis rotaru"
  },
  "runs": [
+  {
+   "at": "2026-12-03T18:00:49.519Z",
+   "new": 87,
+   "seen": 94,
+   "reachedMark": false,
+   "note": "preluare inițială 1–3 dec."
+  },
   {
    "at": "2026-12-03T17:57:10.975Z",
    "new": 3,
