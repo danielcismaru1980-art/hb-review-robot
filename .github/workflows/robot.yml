@@ -2,8 +2,8 @@ name: Robot review-uri
 
 on:
   schedule:
-    # 21:40 UTC = 23:40 ora României iarna (00:40 vara)
-    - cron: "40 21 * * *"
+    # la fiecare 15 minute (Google arată robotului doar cele mai noi recenzii)
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
