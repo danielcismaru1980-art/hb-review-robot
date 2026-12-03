@@ -1,7 +1,7 @@
 // Robotul de review-uri pentru Concursul ospătarilor – Hanu' Berarilor Casa Soare.
 // Rulează în fiecare seară pe GitHub Actions: deschide pagina Google Maps, sortează „Cele mai noi”,
 // citește în jos până ajunge la semnul lăsat data trecută și salvează recenziile noi.
-import { chromium } from "playwright";
+import { chromium } from "playwright-core";
 import fs from "node:fs";
 
 const CFG = JSON.parse(fs.readFileSync("config.json", "utf8"));
@@ -26,8 +26,8 @@ function relToDate(raw) {
   let t = norm(raw).replace(/^(editat[a]?|edited|modificat[a]?)\s+/, "").replace(/\s+/g, " ");
   const N = x => ({ o: 1, un: 1, una: 1, a: 1, an: 1, one: 1 }[x] || +x);
   let m, n, u;
-  if ((m = t.match(/acum\s+(\d+|o|un|una)\s+(secunde|secunda|minut|minute|ora|ore|zi|zile|saptamana|saptamani|luna|luni|an|ani)/))) { n = N(m[1]); u = m[2]; }
-  else if ((m = t.match(/(\d+|a|an|one)\s+(seconds?|minutes?|hours?|days?|weeks?|months?|years?)\s+ago/))) { n = N(m[1]); u = m[2]; }
+  if ((m = t.match(/acum\s+(\d+|o|un|una)\s+(?:de\s+)?(secunde|secunda|minut|minute|ora|ore|zi|zile|saptamana|saptamani|luna|luni|an|ani)/))) { n = N(m[1]); u = m[2]; }
+  else if ((m = t.match(/(\d+|a|an|one)\s+(?:of\s+)?(seconds?|minutes?|hours?|days?|weeks?|months?|years?)\s+ago/))) { n = N(m[1]); u = m[2]; }
   else if (/ieri|yesterday/.test(t)) { n = 1; u = "zi"; }
   else if (/acum cateva|chiar acum|just now|acum un minut|acum o ora|azi|today/.test(t)) { n = 0; u = "ora"; }
   else return null;
@@ -72,10 +72,10 @@ async function run() {
       await page.waitForTimeout(3000);
     }
     // sortare: Cele mai noi
-    const sortBtn = page.locator('button[aria-label*="Sortează"], button[aria-label*="Sort"], button[data-value="Sortează"], button[data-value="Sort"]').first();
+    const sortBtn = page.locator('button[aria-haspopup][aria-label*="Cele mai"], button[aria-haspopup][aria-label*="evaluare"], button[aria-haspopup][aria-label*="Most"], button[aria-haspopup][aria-label*="Newest"], button[aria-label*="Sortează"], button[aria-label*="Sort"]').first();
     await sortBtn.click({ timeout: 20000 });
-    await page.waitForTimeout(1000);
-    await page.getByRole("menuitemradio", { name: /Cele mai noi|Newest/i }).first().click({ timeout: 15000 });
+    await page.waitForTimeout(1200);
+    await page.getByRole("menuitemradio", { name: /Cele mai recente|Cele mai noi|Newest/i }).first().click({ timeout: 15000 });
     await page.waitForTimeout(3500);
     await page.locator("div[data-review-id]").first().waitFor({ timeout: 30000 });
 
@@ -83,7 +83,7 @@ async function run() {
     let reachedMark = false, idle = 0, lastCount = 0;
     for (let round = 0; round < 400; round++) {
       // deschide textele lungi („Mai mult”)
-      await page.evaluate(() => document.querySelectorAll('button[aria-expanded="false"]').forEach(b => { if (/^(mai mult|more|vezi mai mult)$/i.test((b.innerText || b.getAttribute("aria-label") || "").trim())) b.click(); }));
+      await page.evaluate(() => document.querySelectorAll('button[aria-expanded="false"]').forEach(b => { if (/^(vezi )?mai multe?$|^(see )?more$/i.test((b.innerText || b.getAttribute("aria-label") || "").trim())) { if (!b.closest(".CDe7pd")) b.click(); } }));
       const batch = await page.evaluate(() => {
         const out = [];
         const blocks = [...document.querySelectorAll("div[data-review-id]")].filter(el => !el.parentElement.closest("div[data-review-id]"));
@@ -92,9 +92,9 @@ async function run() {
           const author = el.getAttribute("aria-label") || (el.querySelector(".d4r55") || {}).innerText || "";
           let stars = null;
           for (const s of el.querySelectorAll('[role="img"][aria-label]')) { const m = s.getAttribute("aria-label").match(/(\d)[.,]?\d*\s*(din 5\s*)?(stele|stea|star)/i) || s.getAttribute("aria-label").match(/^(\d)\s*\/\s*5/); if (m) { stars = +m[1]; break; } }
-          if (stars == null) { const t = (el.querySelector(".fzvQIb") || {}).innerText || ""; const m = t.match(/^(\d)\s*\/\s*5/); if (m) stars = +m[1]; }
+          if (stars == null) { const t = (el.querySelector(".fzvQIb") || {}).innerText || ""; const m = t.match(/^(\d)\s*\/\s*5/) || el.innerText.match(/\n(\d)\/5\n/); if (m) stars = +m[1]; }
           const rel = ((el.querySelector(".rsqaWe") || el.querySelector(".xRkPPb")) || {}).innerText || "";
-          const textEl = el.querySelector(".wiI7pd") || el.querySelector('[class*="MyEned"] span');
+          const textEl = el.querySelector(".MyEned .wiI7pd") || [...el.querySelectorAll(".wiI7pd")].find(w => !w.closest(".CDe7pd"));
           const text = textEl ? textEl.innerText : "";
           out.push({ id, author: author.trim(), stars, rel: rel.trim(), text: (text || "").trim() });
         }

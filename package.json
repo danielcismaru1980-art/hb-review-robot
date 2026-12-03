@@ -3,5 +3,5 @@
   "private": true,
   "type": "module",
   "scripts": { "start": "node robot.mjs" },
-  "dependencies": { "playwright": "1.49.1" }
+  "dependencies": { "playwright-core": "1.49.1" }
 }
