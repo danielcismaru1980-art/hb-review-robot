@@ -1,5 +1,5 @@
 // Robotul de review-uri pentru Concursul ospătarilor – Hanu' Berarilor Casa Soare.
-// Rulează în fiecare seară pe GitHub Actions: deschide pagina Google Maps, sortează „Cele mai noi”,
+// Rulează la fiecare 15 minute pe GitHub Actions: deschide pagina Google Maps, sortează „Cele mai noi”,
 // citește în jos până ajunge la semnul lăsat data trecută și salvează recenziile noi.
 import { chromium } from "playwright-core";
 import fs from "node:fs";
@@ -112,6 +112,9 @@ async function run() {
       if (reachedMark || found.size >= maxReviews || oldest > stopAge) break;
       if (found.size === lastCount) { if (++idle >= 10) break; } else idle = 0;
       lastCount = found.size;
+      // în „secțiunea limitată” Google pune un buton „Vezi mai multe recenzii”
+      const more = page.getByRole("button", { name: /Vezi mai multe recenzii|More reviews/i }).first();
+      if (await more.count().catch(() => 0) && await more.isVisible().catch(() => false)) { await more.click().catch(() => {}); await page.waitForTimeout(3000); }
       // derulează lista de recenzii
       await page.evaluate(() => {
         const all = document.querySelectorAll("div[data-review-id]");
@@ -126,7 +129,6 @@ async function run() {
       if (box) { await page.mouse.move(box.x + box.width / 2, Math.max(50, Math.min(box.y + 20, 950))); await page.mouse.wheel(0, 3000); }
       await page.waitForTimeout(1800 + Math.random() * 800);
     }
-    if (found.size < 15) { try { await page.screenshot({ path: `${DATA}/ultima.jpg`, type: "jpeg", quality: 50 }); } catch {} }
 
     const all = [...found.values()];
     if (!all.length) throw new Error("nu am găsit nicio recenzie pe pagină");
@@ -135,12 +137,14 @@ async function run() {
       .map(r => ({ id: r.id, author: r.author, stars: r.stars, date: r.date, approx: !!r.approx, rel: r.rel, text: r.text, fetchedAt: now.toISOString() }));
     const keepFrom = addDays(today, -(CFG.keepDays || 120));
     const merged = [...fresh, ...reviews].filter(r => r.date >= keepFrom).sort((a, b) => b.date.localeCompare(a.date));
+    // fără recenzii noi și fără eroare anterioară nu scriem nimic (nu încărcăm istoricul la fiecare verificare)
+    if (!fresh.length && state.backfilled && !state.error) { console.log(`OK: ${all.length} citite, 0 noi`); return; }
     fs.writeFileSync(REV, JSON.stringify(merged, null, 1));
     const newest = all[0];
     const runs = [{ at: now.toISOString(), new: fresh.length, seen: all.length, reachedMark }, ...(state.runs || [])].slice(0, 40);
     fs.writeFileSync(STATE, JSON.stringify({
       lastRun: now.toISOString(), lastNew: fresh.length, lastSeen: all.length, reachedMark, error: null,
-      backfilled: state.backfilled || all.some(r => r.date < CFG.startDate) || found.size >= maxReviews,
+      backfilled: true,
       mark: newest ? { id: newest.id, date: newest.date, author: newest.author } : mark, runs,
     }, null, 1));
     try { fs.unlinkSync(`${DATA}/eroare.png`); } catch {}
