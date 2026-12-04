@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T17:40:47.602Z",
+ "lastRun": "2026-12-04T18:40:20.173Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2todWRtbFZlamhUZFhneFlXVmxMVVJWU0dVM1JVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4eE1WcEhTWEJzV0MxVFVGRkdNR2xuWHpKNU5YYxAB",
   "date": "2026-12-04",
-  "author": "Vlad Chiciudean"
+  "author": "Marco Lambrugo"
  },
  "runs": [
+  {
+   "at": "2026-12-04T18:40:20.173Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-04T17:40:47.602Z",
    "new": 1,
