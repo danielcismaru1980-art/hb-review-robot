@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T11:56:02.214Z",
+ "lastRun": "2026-12-04T13:10:32.316Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVpIQlpWbUpLU1ZScVVqZ3RjSGxVYldsVlpHYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21OVlpXRjJVVm93VFVsYU1VdG9iR055U0dZNGVuYxAB",
   "date": "2026-12-04",
-  "author": "Alessandro Pezzato"
+  "author": "Gheorghe Dan"
  },
  "runs": [
+  {
+   "at": "2026-12-04T13:10:32.316Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T11:56:02.214Z",
    "new": 5,
