@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T08:40:25.253Z",
- "lastNew": 5,
+ "lastRun": "2026-12-04T09:51:16.974Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sS04wVnZjVWh1Y1V0TE5FWkZUMVV3ZFhWWE4xRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25GNFJ6SnFNWGhwT1d0aldFRXdjek5FZGtveFkxRRAB",
   "date": "2026-12-04",
-  "author": "claudiu mircea"
+  "author": "claudiu cicos"
  },
  "runs": [
+  {
+   "at": "2026-12-04T09:51:16.974Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-04T08:40:25.253Z",
    "new": 5,
