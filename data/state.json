@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T04:56:55.590Z",
+ "lastRun": "2026-12-04T07:12:17.308Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25aS2MzQTRlVE5TVFhSZk1WSldRM0pHVkZoSWFrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcllsaGZSekpqVVhsdk1WaDVlSGhuV2pkZk9IYxAB",
   "date": "2026-12-04",
-  "author": "Sebastian Trifan"
+  "author": "adora legal"
  },
  "runs": [
+  {
+   "at": "2026-12-04T07:12:17.308Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-04T04:56:55.590Z",
    "new": 1,
