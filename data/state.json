@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T14:29:28.690Z",
- "lastNew": 5,
+ "lastRun": "2026-12-04T16:39:52.739Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVVYbE5RMjF1VWtwNFJEUnZUazFNWkRjdFJsRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCaVRYRmtaRFU1TTBwcFVYZGxSa1JzVmpsS1QzYxAB",
   "date": "2026-12-04",
-  "author": "Encarni"
+  "author": "Mihaela Ene"
  },
  "runs": [
+  {
+   "at": "2026-12-04T16:39:52.739Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-04T14:29:28.690Z",
    "new": 5,
