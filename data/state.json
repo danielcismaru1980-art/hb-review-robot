@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T13:10:32.316Z",
+ "lastRun": "2026-12-04T14:29:28.690Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21OVlpXRjJVVm93VFVsYU1VdG9iR055U0dZNGVuYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVVYbE5RMjF1VWtwNFJEUnZUazFNWkRjdFJsRRAB",
   "date": "2026-12-04",
-  "author": "Gheorghe Dan"
+  "author": "Encarni"
  },
  "runs": [
+  {
+   "at": "2026-12-04T14:29:28.690Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T13:10:32.316Z",
    "new": 5,
