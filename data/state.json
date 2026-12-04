@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T21:37:21.661Z",
- "lastNew": 5,
+ "lastRun": "2026-12-04T22:37:53.373Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25rd2NrbGlibVJSUzNSM2JYQk9ZWEpEYzAxZlUxRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCR1UwWmFablZ3TmxkeVZqUXROMjU2ZEc5NVNYYxAB",
   "date": "2026-12-04",
-  "author": "C D"
+  "author": "Catalin Iacob"
  },
  "runs": [
+  {
+   "at": "2026-12-04T22:37:53.373Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T21:37:21.661Z",
    "new": 5,
