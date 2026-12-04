@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T16:39:52.739Z",
- "lastNew": 4,
+ "lastRun": "2026-12-04T17:40:47.602Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCaVRYRmtaRFU1TTBwcFVYZGxSa1JzVmpsS1QzYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2todWRtbFZlamhUZFhneFlXVmxMVVJWU0dVM1JVRRAB",
   "date": "2026-12-04",
-  "author": "Mihaela Ene"
+  "author": "Vlad Chiciudean"
  },
  "runs": [
+  {
+   "at": "2026-12-04T17:40:47.602Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-04T16:39:52.739Z",
    "new": 4,
