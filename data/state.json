@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T18:40:20.173Z",
+ "lastRun": "2026-12-04T19:50:37.226Z",
  "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4eE1WcEhTWEJzV0MxVFVGRkdNR2xuWHpKNU5YYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25FM2N6QkJNRzlYYjNSWWRucGxMWGwwWlhWcVQzYxAB",
   "date": "2026-12-04",
-  "author": "Marco Lambrugo"
+  "author": "Samantha Sacnicté"
  },
  "runs": [
+  {
+   "at": "2026-12-04T19:50:37.226Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T18:40:20.173Z",
    "new": 1,
