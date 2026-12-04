@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T07:12:17.308Z",
- "lastNew": 1,
+ "lastRun": "2026-12-04T08:40:25.253Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcllsaGZSekpqVVhsdk1WaDVlSGhuV2pkZk9IYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sS04wVnZjVWh1Y1V0TE5FWkZUMVV3ZFhWWE4xRRAB",
   "date": "2026-12-04",
-  "author": "adora legal"
+  "author": "claudiu mircea"
  },
  "runs": [
+  {
+   "at": "2026-12-04T08:40:25.253Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T07:12:17.308Z",
    "new": 1,
