@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T12:51:15.863Z",
+ "lastRun": "2026-12-05T13:59:27.191Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGb2JYSlFaSGh5U21zeVFVbEVXRE5UZHpWVWNFRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKWFdrMWtWbkZSU0RNNU5XUTRhM2h2UzNwSE0zYxAB",
   "date": "2026-12-05",
-  "author": "José Alberto Monseco Gómez"
+  "author": "NORA QUINTANA LOPEZ"
  },
  "runs": [
+  {
+   "at": "2026-12-05T13:59:27.191Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-05T12:51:15.863Z",
    "new": 5,
