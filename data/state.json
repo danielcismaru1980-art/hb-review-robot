@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T13:59:27.191Z",
- "lastNew": 5,
+ "lastRun": "2026-12-05T18:12:16.162Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKWFdrMWtWbkZSU0RNNU5XUTRhM2h2UzNwSE0zYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21WbExWWTVUV1I2VVVwSWVGa3lkbnBuZDNSV2QyYxAB",
   "date": "2026-12-05",
-  "author": "NORA QUINTANA LOPEZ"
+  "author": "Christos Vaiopoulos"
  },
  "runs": [
+  {
+   "at": "2026-12-05T18:12:16.162Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-05T13:59:27.191Z",
    "new": 5,
