@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-04T22:37:53.373Z",
- "lastNew": 2,
+ "lastRun": "2026-12-05T00:41:59.931Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCR1UwWmFablZ3TmxkeVZqUXROMjU2ZEc5NVNYYxAB",
-  "date": "2026-12-04",
-  "author": "Catalin Iacob"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOeVdGRnpSa3B2WjNNNVRYRTJZemt4YVY5Q1FtYxAB",
+  "date": "2026-12-05",
+  "author": "Laura Nicolae"
  },
  "runs": [
+  {
+   "at": "2026-12-05T00:41:59.931Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-04T22:37:53.373Z",
    "new": 2,
