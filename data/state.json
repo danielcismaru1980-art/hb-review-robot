@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T07:57:43.902Z",
- "lastNew": 1,
+ "lastRun": "2026-12-05T11:45:44.927Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoc2JIQkhTMDk1VHpCalZqUTJXSGgyTWpGQk4xRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25KalpVRmhRMmhXVTFsYVkzZEJZMjFQUkhwUmVXYxAB",
   "date": "2026-12-05",
-  "author": "Daniel C"
+  "author": "Noah Seyller"
  },
  "runs": [
+  {
+   "at": "2026-12-05T11:45:44.927Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-05T07:57:43.902Z",
    "new": 1,
