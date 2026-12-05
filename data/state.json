@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T18:12:16.162Z",
+ "lastRun": "2026-12-05T20:06:26.734Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21WbExWWTVUV1I2VVVwSWVGa3lkbnBuZDNSV2QyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWQmJYQnVYMGRaU1dNMWNubExkMmh2VFdSZlEzYxAB",
   "date": "2026-12-05",
-  "author": "Christos Vaiopoulos"
+  "author": "Ionut Andrei Predescu"
  },
  "runs": [
+  {
+   "at": "2026-12-05T20:06:26.734Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-05T18:12:16.162Z",
    "new": 1,
