@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T00:41:59.931Z",
- "lastNew": 3,
+ "lastRun": "2026-12-05T07:57:43.902Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOeVdGRnpSa3B2WjNNNVRYRTJZemt4YVY5Q1FtYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoc2JIQkhTMDk1VHpCalZqUTJXSGgyTWpGQk4xRRAB",
   "date": "2026-12-05",
-  "author": "Laura Nicolae"
+  "author": "Daniel C"
  },
  "runs": [
+  {
+   "at": "2026-12-05T07:57:43.902Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-05T00:41:59.931Z",
    "new": 3,
