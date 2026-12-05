@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-05T11:45:44.927Z",
- "lastNew": 2,
+ "lastRun": "2026-12-05T12:51:15.863Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25KalpVRmhRMmhXVTFsYVkzZEJZMjFQUkhwUmVXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGb2JYSlFaSGh5U21zeVFVbEVXRE5UZHpWVWNFRRAB",
   "date": "2026-12-05",
-  "author": "Noah Seyller"
+  "author": "José Alberto Monseco Gómez"
  },
  "runs": [
+  {
+   "at": "2026-12-05T12:51:15.863Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-05T11:45:44.927Z",
    "new": 2,
