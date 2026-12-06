@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T16:17:37.135Z",
- "lastNew": 2,
+ "lastRun": "2026-12-06T17:16:29.130Z",
+ "lastNew": 3,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNFFWaFJNMlYwWDFab09UbHViMmRSWmkxcGIyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2treU56Wm9WbWRCYVdKNWVVY3dRamxNTlZZellVRRAB",
   "date": "2026-12-06",
-  "author": "Tatiana-Natalita Medre"
+  "author": "Rares Saulea"
  },
  "runs": [
+  {
+   "at": "2026-12-06T17:16:29.130Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-06T16:17:37.135Z",
    "new": 2,
