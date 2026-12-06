@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T15:16:40.214Z",
- "lastNew": 4,
+ "lastRun": "2026-12-06T16:17:37.135Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOelgwOHRPV014ZVZGVlVuaGxiMDl3YVVNemRIYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNFFWaFJNMlYwWDFab09UbHViMmRSWmkxcGIyYxAB",
   "date": "2026-12-06",
-  "author": "alina alexe"
+  "author": "Tatiana-Natalita Medre"
  },
  "runs": [
+  {
+   "at": "2026-12-06T16:17:37.135Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-06T15:16:40.214Z",
    "new": 4,
