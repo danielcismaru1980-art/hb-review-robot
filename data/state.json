@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T17:16:29.130Z",
+ "lastRun": "2026-12-06T18:13:28.071Z",
  "lastNew": 3,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2treU56Wm9WbWRCYVdKNWVVY3dRamxNTlZZellVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2twQ2IwcHpibWRNWVd4WFVHdEpaR3gxVDBGdWFtYxAB",
   "date": "2026-12-06",
-  "author": "Rares Saulea"
+  "author": "Simona Bicheru"
  },
  "runs": [
+  {
+   "at": "2026-12-06T18:13:28.071Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-06T17:16:29.130Z",
    "new": 3,
