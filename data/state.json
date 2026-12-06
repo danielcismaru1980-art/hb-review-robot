@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T14:27:49.304Z",
- "lastNew": 5,
+ "lastRun": "2026-12-06T15:16:40.214Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxRmNreFpSRk5FWlY5cmNUaGxXakpUTUhGWlZGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOelgwOHRPV014ZVZGVlVuaGxiMDl3YVVNemRIYxAB",
   "date": "2026-12-06",
-  "author": "Carl COS"
+  "author": "alina alexe"
  },
  "runs": [
+  {
+   "at": "2026-12-06T15:16:40.214Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-06T14:27:49.304Z",
    "new": 5,
