@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T19:12:59.622Z",
+ "lastRun": "2026-12-06T20:08:30.664Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChZDSUhNMG9nS0VJQ0FnSURoZzVtWUdnEAE",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21WRU1XOWlSRkEyVjFwSmIwRlFPWFJuUm5Sak5IYxAB",
   "date": "2026-12-06",
-  "author": "George Popescu-Agiu"
+  "author": "Anita Calligaris"
  },
  "runs": [
+  {
+   "at": "2026-12-06T20:08:30.664Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-06T19:12:59.622Z",
    "new": 5,
