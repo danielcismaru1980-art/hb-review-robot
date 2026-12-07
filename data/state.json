@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-07T15:57:37.122Z",
- "lastNew": 2,
+ "lastRun": "2026-12-07T16:59:24.998Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
@@ -11,6 +11,12 @@
   "author": "office desk"
  },
  "runs": [
+  {
+   "at": "2026-12-07T16:59:24.998Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-07T15:57:37.122Z",
    "new": 2,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-03T23:56:31.179Z",
    "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-03T22:02:42.969Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": true
   }
