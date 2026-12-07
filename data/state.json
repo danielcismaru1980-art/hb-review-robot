@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-07T14:50:26.742Z",
- "lastNew": 3,
+ "lastRun": "2026-12-07T15:57:37.122Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWWFJUVnlWMUJmUW1SdWJWQldWVjl0UVdsSlZHYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGWVZGRkNTRWt5WjFsWk5qWmFNRmhtTFVwalEwRRAB",
   "date": "2026-12-07",
-  "author": "Richard Spahn"
+  "author": "office desk"
  },
  "runs": [
+  {
+   "at": "2026-12-07T15:57:37.122Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-07T14:50:26.742Z",
    "new": 3,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-03T22:02:42.969Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-03T20:08:05.270Z",
-   "new": 3,
    "seen": 5,
    "reachedMark": true
   }
