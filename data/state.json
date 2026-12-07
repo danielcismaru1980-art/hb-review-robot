@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-07T19:37:10.435Z",
- "lastNew": 1,
+ "lastRun": "2026-12-07T22:55:14.541Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTmNXaFRkSFoyWVRsM2FtRTJhRUZmT0RoUVFsRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21sUU5IRnlNMFZLT0RKVWQxTkhVMTlqUzNCemFXYxAB",
   "date": "2026-12-07",
-  "author": "Nicolae Sorin Dobrescu"
+  "author": "Cristian Georgescu"
  },
  "runs": [
+  {
+   "at": "2026-12-07T22:55:14.541Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-07T19:37:10.435Z",
    "new": 1,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-04T07:12:17.308Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-04T04:56:55.590Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
