@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-07T13:41:24.058Z",
- "lastNew": 5,
+ "lastRun": "2026-12-07T14:50:26.742Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2toeU1HZDNZbFJPTlZkeFJIVkRVMHR5Y21SSGQzYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWWFJUVnlWMUJmUW1SdWJWQldWVjl0UVdsSlZHYxAB",
   "date": "2026-12-07",
-  "author": "Neus Comas"
+  "author": "Richard Spahn"
  },
  "runs": [
+  {
+   "at": "2026-12-07T14:50:26.742Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-07T13:41:24.058Z",
    "new": 5,
@@ -244,13 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-03T18:00:49.519Z",
-   "new": 87,
-   "seen": 94,
-   "reachedMark": false,
-   "note": "preluare inițială 1–3 dec."
   }
  ]
 }
