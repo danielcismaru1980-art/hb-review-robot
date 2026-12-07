@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-06T21:47:19.291Z",
- "lastNew": 2,
+ "lastRun": "2026-12-07T09:57:08.902Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1alJteERRV1JUV0VZd2NWVTBNMmxPWkV4UVpXYxAB",
-  "date": "2026-12-06",
-  "author": "David Eusebiu"
+  "id": "ChZDSUhNMG9nS0VJQ0FnSUQtOFA3dkNREAE",
+  "date": "2026-12-07",
+  "author": "C.G. Bostan"
  },
  "runs": [
+  {
+   "at": "2026-12-07T09:57:08.902Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-06T21:47:19.291Z",
    "new": 2,
