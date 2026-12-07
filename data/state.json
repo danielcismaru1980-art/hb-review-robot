@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-07T11:08:40.571Z",
- "lastNew": 1,
+ "lastRun": "2026-12-07T12:13:48.549Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChZDSUhNMG9nS0VJQ0FnSUQtOFA3dkNREAE",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSUlprOVVOWFJRYTA5UmNta3RMVzlJY1hKMVVtYxAB",
   "date": "2026-12-07",
-  "author": "C.G. Bostan"
+  "author": "Marco Marinoni"
  },
  "runs": [
+  {
+   "at": "2026-12-07T12:13:48.549Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-07T11:08:40.571Z",
    "new": 1,
@@ -243,12 +249,6 @@
   {
    "at": "2026-12-03T17:57:10.975Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-03T17:52:53.776Z",
-   "new": 5,
    "seen": 5,
    "reachedMark": false
   }
