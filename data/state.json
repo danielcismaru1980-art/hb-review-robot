@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T19:48:39.021Z",
- "lastNew": 4,
+ "lastRun": "2026-12-08T20:47:02.444Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21nM1UyRjZlVGxCTlVsMmRGZHdWVE5yUlhSRWJsRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT214Rk1UTkNabmR4ZEhGVk9XRk5UbnA0V2pKQ05HYxAB",
   "date": "2026-12-08",
-  "author": "Stefano Ene"
+  "author": "Ciprian Raul Pop"
  },
  "runs": [
+  {
+   "at": "2026-12-08T20:47:02.444Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-08T19:48:39.021Z",
    "new": 4,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-04T17:40:47.602Z",
    "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-04T16:39:52.739Z",
-   "new": 4,
    "seen": 5,
    "reachedMark": true
   }
