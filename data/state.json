@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T16:34:57.670Z",
- "lastNew": 3,
+ "lastRun": "2026-12-08T19:48:39.021Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25kU2QxOTVjWGhQTTA0M2MzRktjMlZmUkZoMFZWRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21nM1UyRjZlVGxCTlVsMmRGZHdWVE5yUlhSRWJsRRAB",
   "date": "2026-12-08",
-  "author": "mariana velicu"
+  "author": "Stefano Ene"
  },
  "runs": [
+  {
+   "at": "2026-12-08T19:48:39.021Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-08T16:34:57.670Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-04T14:29:28.690Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
