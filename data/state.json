@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T12:48:02.026Z",
- "lastNew": 5,
+ "lastRun": "2026-12-08T14:12:09.787Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sSVEwbFVaRWx4YTBSclJHRlZjelpZYm05VFRrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCRVlVRndWMkprWDFsdVEwUllaVGgyUmtneWJGRRAB",
   "date": "2026-12-08",
-  "author": "JP Fragoso Almeida"
+  "author": "Andrea Bariatti"
  },
  "runs": [
+  {
+   "at": "2026-12-08T14:12:09.787Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-08T12:48:02.026Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T09:51:16.974Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
