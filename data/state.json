@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T14:12:09.787Z",
- "lastNew": 4,
+ "lastRun": "2026-12-08T15:20:59.639Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCRVlVRndWMkprWDFsdVEwUllaVGgyUmtneWJGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sdVdHSXRUVzFvV1haT09GWmZVMGhFVXpscldIYxAB",
   "date": "2026-12-08",
-  "author": "Andrea Bariatti"
+  "author": "Rodica Lungu"
  },
  "runs": [
+  {
+   "at": "2026-12-08T15:20:59.639Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-08T14:12:09.787Z",
    "new": 4,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-04T13:10:32.316Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T11:56:02.214Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
