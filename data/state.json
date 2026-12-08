@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T08:25:35.039Z",
- "lastNew": 1,
+ "lastRun": "2026-12-08T12:48:02.026Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tveldpMUtPVzVaY21oWk4wNWpkUzB4WlhoUVdGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sSVEwbFVaRWx4YTBSclJHRlZjelpZYm05VFRrRRAB",
   "date": "2026-12-08",
-  "author": "Răzvan Ghebaur"
+  "author": "JP Fragoso Almeida"
  },
  "runs": [
+  {
+   "at": "2026-12-08T12:48:02.026Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-08T08:25:35.039Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-04T08:40:25.253Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
