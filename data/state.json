@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T21:47:54.144Z",
- "lastNew": 5,
+ "lastRun": "2026-12-08T22:50:51.840Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xveFQybEZRa2Q1Vm1aeWRuVnFVbTlOV1hJMlptYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21JeGJtZEhlVTFyVkdSRU1FeHRTV1JCWWs5alQwRRAB",
   "date": "2026-12-08",
-  "author": "Adrian Mantea"
+  "author": "Giulio Mannino"
  },
  "runs": [
+  {
+   "at": "2026-12-08T22:50:51.840Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-08T21:47:54.144Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T18:40:20.173Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
