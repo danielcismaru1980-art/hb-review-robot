@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T20:47:02.444Z",
- "lastNew": 2,
+ "lastRun": "2026-12-08T21:47:54.144Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT214Rk1UTkNabmR4ZEhGVk9XRk5UbnA0V2pKQ05HYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xveFQybEZRa2Q1Vm1aeWRuVnFVbTlOV1hJMlptYxAB",
   "date": "2026-12-08",
-  "author": "Ciprian Raul Pop"
+  "author": "Adrian Mantea"
  },
  "runs": [
+  {
+   "at": "2026-12-08T21:47:54.144Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-08T20:47:02.444Z",
    "new": 2,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-04T18:40:20.173Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-04T17:40:47.602Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
