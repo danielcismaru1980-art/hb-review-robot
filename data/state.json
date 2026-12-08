@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-08T15:20:59.639Z",
- "lastNew": 2,
+ "lastRun": "2026-12-08T16:34:57.670Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sdVdHSXRUVzFvV1haT09GWmZVMGhFVXpscldIYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25kU2QxOTVjWGhQTTA0M2MzRktjMlZmUkZoMFZWRRAB",
   "date": "2026-12-08",
-  "author": "Rodica Lungu"
+  "author": "mariana velicu"
  },
  "runs": [
+  {
+   "at": "2026-12-08T16:34:57.670Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-08T15:20:59.639Z",
    "new": 2,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-04T14:29:28.690Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T13:10:32.316Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
