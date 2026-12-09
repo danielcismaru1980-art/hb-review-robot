@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T12:48:11.162Z",
- "lastNew": 3,
+ "lastRun": "2026-12-09T14:49:15.268Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxRFJFczRWMUI0VldOcVgzTjZkVWx3UjFKWVkzYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25jNWNrVTFkMFZvZDBSS2RIbFVOVVppU1VaUFdXYxAB",
   "date": "2026-12-09",
-  "author": "Nahia Isuskiza Garcia"
+  "author": "Maite Avellan"
  },
  "runs": [
+  {
+   "at": "2026-12-09T14:49:15.268Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-09T12:48:11.162Z",
    "new": 3,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-05T00:41:59.931Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T22:37:53.373Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": false
   }
