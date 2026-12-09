@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T07:09:38.290Z",
- "lastNew": 1,
+ "lastRun": "2026-12-09T11:02:56.688Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChZDSUhNMG9nS0VJQ0FnSURfd2ZuM1hREAE",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWaVVubEtNVEZ1VTNaUldHaFllRU4yVEdaSmFXYxAB",
   "date": "2026-12-09",
-  "author": "Mihai Vlad Tociu"
+  "author": "Bujorean Ana Maria"
  },
  "runs": [
+  {
+   "at": "2026-12-09T11:02:56.688Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-09T07:09:38.290Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-04T21:37:21.661Z",
    "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-04T20:43:47.633Z",
-   "new": 4,
    "seen": 5,
    "reachedMark": false
   }
