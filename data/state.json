@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T18:02:39.532Z",
- "lastNew": 5,
+ "lastRun": "2026-12-09T19:16:39.562Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25RNGJHZEJOR042WkZkRVZVSnFSVnBDVGw5VE1GRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWk9GSmtTbXBYYkhCWGFVMTFOR0ZOU2xWb2EwRRAB",
   "date": "2026-12-09",
-  "author": "alina gitlan"
+  "author": "Cristian Barbaro"
  },
  "runs": [
+  {
+   "at": "2026-12-09T19:16:39.562Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-09T18:02:39.532Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-05T11:45:44.927Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
