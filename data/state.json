@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T16:36:15.005Z",
+ "lastRun": "2026-12-09T18:02:39.532Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVFJrZzRlVkZoTVRKeU5rY3hkemxWYzFOMFpFRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25RNGJHZEJOR042WkZkRVZVSnFSVnBDVGw5VE1GRRAB",
   "date": "2026-12-09",
-  "author": "Luiza Jurj"
+  "author": "alina gitlan"
  },
  "runs": [
+  {
+   "at": "2026-12-09T18:02:39.532Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-09T16:36:15.005Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-05T11:45:44.927Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-05T07:57:43.902Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
