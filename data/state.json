@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T19:16:39.562Z",
- "lastNew": 1,
+ "lastRun": "2026-12-09T20:42:19.472Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWk9GSmtTbXBYYkhCWGFVMTFOR0ZOU2xWb2EwRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObFFrWkRURXR5ZW5aTmJGVnNkMDl1ZEd0cVoyYxAB",
   "date": "2026-12-09",
-  "author": "Cristian Barbaro"
+  "author": "Laura Oprescu"
  },
  "runs": [
+  {
+   "at": "2026-12-09T20:42:19.472Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-09T19:16:39.562Z",
    "new": 1,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-05T13:59:27.191Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-05T12:51:15.863Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
