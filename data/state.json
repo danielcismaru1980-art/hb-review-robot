@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T14:49:15.268Z",
- "lastNew": 4,
+ "lastRun": "2026-12-09T16:36:15.005Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25jNWNrVTFkMFZvZDBSS2RIbFVOVVppU1VaUFdXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVFJrZzRlVkZoTVRKeU5rY3hkemxWYzFOMFpFRRAB",
   "date": "2026-12-09",
-  "author": "Maite Avellan"
+  "author": "Luiza Jurj"
  },
  "runs": [
+  {
+   "at": "2026-12-09T16:36:15.005Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-09T14:49:15.268Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-05T00:41:59.931Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
