@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T20:42:19.472Z",
- "lastNew": 5,
+ "lastRun": "2026-12-09T21:49:00.957Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObFFrWkRURXR5ZW5aTmJGVnNkMDl1ZEd0cVoyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SWmNHTnVhMEZyTFY5YU1rRk1jR1pzU21OMlIxRRAB",
   "date": "2026-12-09",
-  "author": "Laura Oprescu"
+  "author": "Irene García Villa"
  },
  "runs": [
+  {
+   "at": "2026-12-09T21:49:00.957Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-09T20:42:19.472Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-05T13:59:27.191Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
