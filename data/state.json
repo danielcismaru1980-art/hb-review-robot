@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-09T21:49:00.957Z",
- "lastNew": 2,
+ "lastRun": "2026-12-10T11:35:03.137Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SWmNHTnVhMEZyTFY5YU1rRk1jR1pzU21OMlIxRRAB",
-  "date": "2026-12-09",
-  "author": "Irene García Villa"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwZldscG1iMnBmY2pWMFlsZDBNalYxWkc1bk9YYxAB",
+  "date": "2026-12-10",
+  "author": "Maria S"
  },
  "runs": [
+  {
+   "at": "2026-12-10T11:35:03.137Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-09T21:49:00.957Z",
    "new": 2,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-05T20:06:26.734Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-05T18:12:16.162Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
