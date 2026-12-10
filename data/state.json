@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T19:58:48.768Z",
- "lastNew": 1,
+ "lastRun": "2026-12-10T21:13:31.307Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRk0zZ3RjbTk1ZEZCTFZEZFhZMk5GT0hWaGIwRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJemVqTm5PR054TnpaUmNUQnlZMHhQYkZGb05IYxAB",
   "date": "2026-12-10",
-  "author": "Diana Elena Giuglea"
+  "author": "Maria Alexandra"
  },
  "runs": [
+  {
+   "at": "2026-12-10T21:13:31.307Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-10T19:58:48.768Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-06T16:17:37.135Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
