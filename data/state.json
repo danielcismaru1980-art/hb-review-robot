@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T22:33:27.655Z",
- "lastNew": 5,
+ "lastRun": "2026-12-10T23:52:28.920Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25RM2FHdGhSSGh0Wld4Zk1XVmxOWFp3WDB0dVYxRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT201clEzWmhheTFpVEVvNGVWOTVNVTVEUjJwb1dtYxAB",
   "date": "2026-12-11",
-  "author": "V C"
+  "author": "Ioana Bugan"
  },
  "runs": [
+  {
+   "at": "2026-12-10T23:52:28.920Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T22:33:27.655Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-06T19:12:59.622Z",
    "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-06T18:13:28.071Z",
-   "new": 3,
    "seen": 5,
    "reachedMark": false
   }
