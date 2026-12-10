@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T11:35:03.137Z",
- "lastNew": 3,
+ "lastRun": "2026-12-10T13:15:01.663Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwZldscG1iMnBmY2pWMFlsZDBNalYxWkc1bk9YYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SelZrTmlaVEpvWXpoTlpVYzJNMEZUV2xweFdXYxAB",
   "date": "2026-12-10",
-  "author": "Maria S"
+  "author": "Luminita Zaharia"
  },
  "runs": [
+  {
+   "at": "2026-12-10T13:15:01.663Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T11:35:03.137Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-05T20:06:26.734Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
