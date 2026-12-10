@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T13:15:01.663Z",
- "lastNew": 5,
+ "lastRun": "2026-12-10T15:09:20.420Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SelZrTmlaVEpvWXpoTlpVYzJNMEZUV2xweFdXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tobk1Xa3RaMU10ZUdGaGVWUmlNRTlRWlRSc1dIYxAB",
   "date": "2026-12-10",
-  "author": "Luminita Zaharia"
+  "author": "mariana damaschin"
  },
  "runs": [
+  {
+   "at": "2026-12-10T15:09:20.420Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T13:15:01.663Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-06T13:33:27.339Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-06T12:16:26.605Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
