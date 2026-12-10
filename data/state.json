@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T21:13:31.307Z",
- "lastNew": 4,
+ "lastRun": "2026-12-10T22:33:27.655Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJemVqTm5PR054TnpaUmNUQnlZMHhQYkZGb05IYxAB",
-  "date": "2026-12-10",
-  "author": "Maria Alexandra"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25RM2FHdGhSSGh0Wld4Zk1XVmxOWFp3WDB0dVYxRRAB",
+  "date": "2026-12-11",
+  "author": "V C"
  },
  "runs": [
+  {
+   "at": "2026-12-10T22:33:27.655Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T21:13:31.307Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-06T17:16:29.130Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
