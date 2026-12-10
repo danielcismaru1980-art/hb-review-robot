@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T18:21:38.252Z",
+ "lastRun": "2026-12-10T19:58:48.768Z",
  "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGeWF6Vm1jRkZzU1cxQlVqRm5WVEZSYjNvdFZGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRk0zZ3RjbTk1ZEZCTFZEZFhZMk5GT0hWaGIwRRAB",
   "date": "2026-12-10",
-  "author": "Gigi Olariu"
+  "author": "Diana Elena Giuglea"
  },
  "runs": [
+  {
+   "at": "2026-12-10T19:58:48.768Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-10T18:21:38.252Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-06T15:16:40.214Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
