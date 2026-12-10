@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T16:48:31.333Z",
- "lastNew": 4,
+ "lastRun": "2026-12-10T18:21:38.252Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25kM1VXeFVaMlp2YjFOeVVFMUxUVVF5VlRoTVMyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGeWF6Vm1jRkZzU1cxQlVqRm5WVEZSYjNvdFZGRRAB",
   "date": "2026-12-10",
-  "author": "Aldo De la Fuente"
+  "author": "Gigi Olariu"
  },
  "runs": [
+  {
+   "at": "2026-12-10T18:21:38.252Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T16:48:31.333Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-06T14:27:49.304Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
