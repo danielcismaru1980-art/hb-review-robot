@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-11T16:42:48.693Z",
- "lastNew": 2,
+ "lastRun": "2026-12-11T19:37:47.529Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SeUxVOXZVMmRaV0VGNVRtaGlkM2xvVVZSbVFWRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25Ga1NUSlNjMFJtYm1kT04zSnBhRUpMTTFWTFFVRRAB",
   "date": "2026-12-11",
-  "author": "Geanina Popescu"
+  "author": "Sorin Stanescu"
  },
  "runs": [
+  {
+   "at": "2026-12-11T19:37:47.529Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-11T16:42:48.693Z",
    "new": 2,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-07T11:08:40.571Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-07T09:57:08.902Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
