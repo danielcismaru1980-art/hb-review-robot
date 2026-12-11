@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-10T23:52:28.920Z",
- "lastNew": 2,
+ "lastRun": "2026-12-11T11:48:34.322Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT201clEzWmhheTFpVEVvNGVWOTVNVTVEUjJwb1dtYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFeU5UUlZiWE4yYzE5YVVscFZiMWRUU0dGYWExRRAB",
   "date": "2026-12-11",
-  "author": "Ioana Bugan"
+  "author": "Emilia Noaghiu"
  },
  "runs": [
+  {
+   "at": "2026-12-11T11:48:34.322Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-10T23:52:28.920Z",
    "new": 2,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-06T20:08:30.664Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-06T19:12:59.622Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
