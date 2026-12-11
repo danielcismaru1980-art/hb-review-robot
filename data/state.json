@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-11T15:08:30.698Z",
+ "lastRun": "2026-12-11T16:42:48.693Z",
  "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
@@ -11,6 +11,12 @@
   "author": "Geanina Popescu"
  },
  "runs": [
+  {
+   "at": "2026-12-11T16:42:48.693Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-11T15:08:30.698Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-06T21:47:19.291Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
