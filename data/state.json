@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-12T14:40:25.178Z",
- "lastNew": 5,
+ "lastRun": "2026-12-12T15:42:13.709Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWQ1R6UnFSVkpXYnpoclgyUjNVbWhMZG1rNVVrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5d1VWSm9TSE5DTW1JNVgwbDBYMkV5YzBadk1VRRAB",
   "date": "2026-12-12",
-  "author": "Ramona Arhire"
+  "author": "Vanessa Lander"
  },
  "runs": [
+  {
+   "at": "2026-12-12T15:42:13.709Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-12T14:40:25.178Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-07T22:55:14.541Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-07T19:37:10.435Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
