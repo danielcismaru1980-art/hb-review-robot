@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-12T11:59:16.141Z",
- "lastNew": 1,
+ "lastRun": "2026-12-12T13:15:08.634Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMFFURmtkM2hwVlZwRVRXZEpPRlptV2pKalVVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xob1dXdHJaR2xOUW5OVmVqTTJlbk5XZGpCM2VXYxAB",
   "date": "2026-12-12",
-  "author": "Marius Dinu"
+  "author": "Rok Sculac"
  },
  "runs": [
+  {
+   "at": "2026-12-12T13:15:08.634Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-12T11:59:16.141Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-07T16:59:24.998Z",
    "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-07T15:57:37.122Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": true
   }
