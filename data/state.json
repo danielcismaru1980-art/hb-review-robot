@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-12T22:41:15.108Z",
- "lastNew": 4,
+ "lastRun": "2026-12-12T23:41:58.058Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
@@ -11,6 +11,12 @@
   "author": "Anup Thokar"
  },
  "runs": [
+  {
+   "at": "2026-12-12T23:41:58.058Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-12T22:41:15.108Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-08T16:34:57.670Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
