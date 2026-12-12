@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-12T16:44:44.085Z",
- "lastNew": 3,
+ "lastRun": "2026-12-12T18:57:26.174Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT201VGNFYzVSVXN5VTE4NVRHcEpXbkJaUWpkWGNVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVVkxZ3dlbXQ2WXpONFdWTm9ha1ZyZDNFM2VsRRAB",
   "date": "2026-12-12",
-  "author": "Timea Lorincz"
+  "author": "Ionut Coman"
  },
  "runs": [
+  {
+   "at": "2026-12-12T18:57:26.174Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-12T16:44:44.085Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-08T08:25:35.039Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
