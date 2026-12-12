@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-12T20:19:25.656Z",
- "lastNew": 4,
+ "lastRun": "2026-12-12T21:39:33.587Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT201U1ZHMHRRMDVvV21OSlkyRnRibWRyVmtoUFVuYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkTmFEaEthemRVVDJkaU5XUXlSamhaU1dSa1lYYxAB",
   "date": "2026-12-12",
-  "author": "Cosmin Vamanu"
+  "author": "Víctor Madera"
  },
  "runs": [
+  {
+   "at": "2026-12-12T21:39:33.587Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-12T20:19:25.656Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-08T14:12:09.787Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
