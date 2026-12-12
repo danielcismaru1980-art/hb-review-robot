@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-12T18:57:26.174Z",
- "lastNew": 1,
+ "lastRun": "2026-12-12T20:19:25.656Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVVkxZ3dlbXQ2WXpONFdWTm9ha1ZyZDNFM2VsRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT201U1ZHMHRRMDVvV21OSlkyRnRibWRyVmtoUFVuYxAB",
   "date": "2026-12-12",
-  "author": "Ionut Coman"
+  "author": "Cosmin Vamanu"
  },
  "runs": [
+  {
+   "at": "2026-12-12T20:19:25.656Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-12T18:57:26.174Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-08T12:48:02.026Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
