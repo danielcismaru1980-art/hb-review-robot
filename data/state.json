@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-11T23:05:09.546Z",
+ "lastRun": "2026-12-12T11:59:16.141Z",
  "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2toU1NFeGpOSHBNYjNwMlJuQlZTbTQ1VlV4YU1HYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMFFURmtkM2hwVlZwRVRXZEpPRlptV2pKalVVRRAB",
   "date": "2026-12-12",
-  "author": "Ana"
+  "author": "Marius Dinu"
  },
  "runs": [
+  {
+   "at": "2026-12-12T11:59:16.141Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-11T23:05:09.546Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-07T14:50:26.742Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
