@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T17:44:59.683Z",
- "lastNew": 3,
+ "lastRun": "2026-12-13T18:42:38.555Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChZDSUhNMG9nS0VJQ0FnSUQtbWY3MFh3EAE",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVeGNsRlJRVFZDVFRGSVpITlJTemhUUlVaQk5HYxAB",
   "date": "2026-12-13",
-  "author": "Dana Vizeteu"
+  "author": "Mariana Melinte"
  },
  "runs": [
+  {
+   "at": "2026-12-13T18:42:38.555Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-13T17:44:59.683Z",
    "new": 3,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-09T14:49:15.268Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-09T12:48:11.162Z",
-   "new": 3,
    "seen": 5,
    "reachedMark": false
   }
