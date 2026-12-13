@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T14:22:59.217Z",
- "lastNew": 5,
+ "lastRun": "2026-12-13T15:40:12.547Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2trdFZtdzBaVTFxWlU5RFQyMW9Ra3BEY2xCbVVXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOU1EzcERkMlZ0ZDB0SGFGWkhNVWgxZVY5c05HYxAB",
   "date": "2026-12-13",
-  "author": "Adriana Tarasila"
+  "author": "Diana Ristea"
  },
  "runs": [
+  {
+   "at": "2026-12-13T15:40:12.547Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-13T14:22:59.217Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-09T07:09:38.290Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-08T22:50:51.840Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
