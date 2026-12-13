@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T16:44:25.800Z",
+ "lastRun": "2026-12-13T17:44:59.683Z",
  "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWaVRUSXRVRTFuVGpCdmVuSnNVVnB4WWtJd1ZHYxAB",
+  "id": "ChZDSUhNMG9nS0VJQ0FnSUQtbWY3MFh3EAE",
   "date": "2026-12-13",
-  "author": "Bianca Petridean"
+  "author": "Dana Vizeteu"
  },
  "runs": [
+  {
+   "at": "2026-12-13T17:44:59.683Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-13T16:44:25.800Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-09T11:02:56.688Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
