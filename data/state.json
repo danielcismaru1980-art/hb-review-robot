@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T11:43:34.893Z",
+ "lastRun": "2026-12-13T12:46:02.871Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxNFpFeFpTR3g2ZDJOcVFXeFlNR2RwTFdOaFpHYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4clIwRmtSbVJ0TkdGQ2VISnBkV2xtTjIxRlRrRRAB",
   "date": "2026-12-13",
-  "author": "bejan bogdan"
+  "author": "Teodora ilie"
  },
  "runs": [
+  {
+   "at": "2026-12-13T12:46:02.871Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-13T11:43:34.893Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-08T20:47:02.444Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
