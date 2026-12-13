@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T20:00:14.019Z",
- "lastNew": 5,
+ "lastRun": "2026-12-13T20:56:23.065Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25odmFsYzBTV0Z6Y0ZOdVNWWnVORkpqWTJjMGVVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVeGNsRlJRVFZDVFRGSVpITlJTemhUUlVaQk5HYxAB",
   "date": "2026-12-13",
-  "author": "alina tudose"
+  "author": "Mariana Melinte"
  },
  "runs": [
+  {
+   "at": "2026-12-13T20:56:23.065Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-13T20:00:14.019Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-09T18:02:39.532Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-09T16:36:15.005Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
