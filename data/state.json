@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T12:46:02.871Z",
- "lastNew": 1,
+ "lastRun": "2026-12-13T14:22:59.217Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4clIwRmtSbVJ0TkdGQ2VISnBkV2xtTjIxRlRrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2trdFZtdzBaVTFxWlU5RFQyMW9Ra3BEY2xCbVVXYxAB",
   "date": "2026-12-13",
-  "author": "Teodora ilie"
+  "author": "Adriana Tarasila"
  },
  "runs": [
+  {
+   "at": "2026-12-13T14:22:59.217Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-13T12:46:02.871Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-08T21:47:54.144Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
