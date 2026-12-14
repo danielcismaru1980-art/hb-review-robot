@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T07:30:37.754Z",
- "lastNew": 1,
+ "lastRun": "2026-12-14T10:05:33.803Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25CSGRGa3RiSFpFYzBNdFVFVTJVMFp1VkRRNU5FRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tZNGEwc3RNWFExTUZwYVRtUk5iRzV1VUU5U2JYYxAB",
   "date": "2026-12-14",
-  "author": "Lior Arad"
+  "author": "Adriana Parvu"
  },
  "runs": [
+  {
+   "at": "2026-12-14T10:05:33.803Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-14T07:30:37.754Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-09T20:42:19.472Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
