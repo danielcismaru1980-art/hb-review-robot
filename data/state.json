@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T20:42:19.570Z",
- "lastNew": 5,
+ "lastRun": "2026-12-14T21:44:23.223Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkdlRqWkRUalZYVTFscVpFWnlhREpVVWs4MVVIYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2twMVlrbEdUbFI2YWpKSFRsbGlkek5IZGtaSGMyYxAB",
   "date": "2026-12-14",
-  "author": "Sara Gasperini"
+  "author": "Arotaritei Dragos"
  },
  "runs": [
+  {
+   "at": "2026-12-14T21:44:23.223Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-14T20:42:19.570Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-10T16:48:31.333Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
