@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T14:03:00.237Z",
- "lastNew": 5,
+ "lastRun": "2026-12-14T17:45:46.844Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25OR05VVlFNazlHUkVZNFYzTTBMWEpoWW5JMFpVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbmRFcHZVek5OVmpOc2NtdHpRbVU1VWs1VE4xRRAB",
   "date": "2026-12-14",
-  "author": "Gabriela Florescu"
+  "author": "Alyssa Watkins"
  },
  "runs": [
+  {
+   "at": "2026-12-14T17:45:46.844Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-14T14:03:00.237Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-10T11:35:03.137Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
