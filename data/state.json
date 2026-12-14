@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-13T20:56:23.065Z",
- "lastNew": 2,
+ "lastRun": "2026-12-14T05:20:23.737Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVeGNsRlJRVFZDVFRGSVpITlJTemhUUlVaQk5HYxAB",
-  "date": "2026-12-13",
-  "author": "Mariana Melinte"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT200NFN6SlNXVXg2YkRJeldrUkdiRkF6WDFkWE5XYxAB",
+  "date": "2026-12-14",
+  "author": "Gabriel Citron"
  },
  "runs": [
+  {
+   "at": "2026-12-14T05:20:23.737Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-13T20:56:23.065Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-09T18:02:39.532Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
