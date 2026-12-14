@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T19:14:39.090Z",
- "lastNew": 3,
+ "lastRun": "2026-12-14T20:42:19.570Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21nNWVIVjVXRmRRVG5CdmVYbzVTRFZSTTNWWlltYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkdlRqWkRUalZYVTFscVpFWnlhREpVVWs4MVVIYxAB",
   "date": "2026-12-14",
-  "author": "Nicoleta Badescu"
+  "author": "Sara Gasperini"
  },
  "runs": [
+  {
+   "at": "2026-12-14T20:42:19.570Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-14T19:14:39.090Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-10T15:09:20.420Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
