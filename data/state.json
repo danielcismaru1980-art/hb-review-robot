@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T10:05:33.803Z",
- "lastNew": 2,
+ "lastRun": "2026-12-14T14:03:00.237Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tZNGEwc3RNWFExTUZwYVRtUk5iRzV1VUU5U2JYYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25OR05VVlFNazlHUkVZNFYzTTBMWEpoWW5JMFpVRRAB",
   "date": "2026-12-14",
-  "author": "Adriana Parvu"
+  "author": "Gabriela Florescu"
  },
  "runs": [
+  {
+   "at": "2026-12-14T14:03:00.237Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-14T10:05:33.803Z",
    "new": 2,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-10T11:35:03.137Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-09T21:49:00.957Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": true
   }

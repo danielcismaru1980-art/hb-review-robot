@@ -1,5 +1,55 @@
 [
  {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25OR05VVlFNazlHUkVZNFYzTTBMWEpoWW5JMFpVRRAB",
+  "author": "Gabriela Florescu",
+  "stars": 5,
+  "date": "2026-12-14",
+  "approx": true,
+  "rel": "adineauri, la \nGoogle",
+  "text": "Ștefan Marius OK",
+  "fetchedAt": "2026-12-14T14:03:00.237Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21ORloyNDJaQzFFZFRWMGRsb3hkV2RRZFc0dGQxRRAB",
+  "author": "Anca Covaliu",
+  "stars": 5,
+  "date": "2026-12-14",
+  "approx": false,
+  "rel": "acum 2 minute, la \nGoogle",
+  "text": "Stefan Marius",
+  "fetchedAt": "2026-12-14T14:03:00.237Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKTlZHTndWbXR1U2w5WldESXlXazVDUWxFMGMwRRAB",
+  "author": "Dan-Stefan Gadiuta",
+  "stars": 5,
+  "date": "2026-12-14",
+  "approx": false,
+  "rel": "Modificat pe acum 2 minute, la \nGoogle",
+  "text": "Ștefan Marius a fost foarte politicos și dornic să ajute! Mâncare bună și locație excelentă!",
+  "fetchedAt": "2026-12-14T14:03:00.237Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxb09XeDNablJKYWxoalUydFpkbFZ4WkVoRGIwRRAB",
+  "author": "Dragos Botez",
+  "stars": 5,
+  "date": "2026-12-14",
+  "approx": false,
+  "rel": "acum 34 de minute, la \nGoogle",
+  "text": "",
+  "fetchedAt": "2026-12-14T14:03:00.237Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzMmNWRmFXa3RWYTNOck15MUJiMmszTkdsSlJrRRAB",
+  "author": "Dan Costin Petrescu",
+  "stars": 5,
+  "date": "2026-12-14",
+  "approx": false,
+  "rel": "acum o oră, la \nGoogle",
+  "text": "Super servirea lui Stefan Marius",
+  "fetchedAt": "2026-12-14T14:03:00.237Z"
+ },
+ {
   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tZNGEwc3RNWFExTUZwYVRtUk5iRzV1VUU5U2JYYxAB",
   "author": "Adriana Parvu",
   "stars": 5,
