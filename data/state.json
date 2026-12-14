@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T05:20:23.737Z",
+ "lastRun": "2026-12-14T07:30:37.754Z",
  "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT200NFN6SlNXVXg2YkRJeldrUkdiRkF6WDFkWE5XYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25CSGRGa3RiSFpFYzBNdFVFVTJVMFp1VkRRNU5FRRAB",
   "date": "2026-12-14",
-  "author": "Gabriel Citron"
+  "author": "Lior Arad"
  },
  "runs": [
+  {
+   "at": "2026-12-14T07:30:37.754Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-14T05:20:23.737Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-09T19:16:39.562Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
