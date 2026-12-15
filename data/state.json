@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-15T16:00:50.037Z",
- "lastNew": 5,
+ "lastRun": "2026-12-15T17:39:33.855Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxeVJIbEpPVTVhT0ZVNVZtYzNaelp0U21ScVFVRRAB",
+  "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2eHJXZTJRRRAB",
   "date": "2026-12-15",
-  "author": "Maria-Georgeta Stoian"
+  "author": "Bora Oztekin"
  },
  "runs": [
+  {
+   "at": "2026-12-15T17:39:33.855Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-15T16:00:50.037Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-11T11:48:34.322Z",
    "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-10T23:52:28.920Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": false
   }
