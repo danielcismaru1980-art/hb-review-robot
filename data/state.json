@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-14T22:57:14.273Z",
- "lastNew": 1,
+ "lastRun": "2026-12-15T12:28:55.986Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2twMVlrbEdUbFI2YWpKSFRsbGlkek5IZGtaSGMyYxAB",
-  "date": "2026-12-14",
-  "author": "Arotaritei Dragos"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVVJXTllXa2hJU0RBeVJuaEVXVTFuTFZCd1RVRRAB",
+  "date": "2026-12-15",
+  "author": "Cristina Bolnavu"
  },
  "runs": [
+  {
+   "at": "2026-12-15T12:28:55.986Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-14T22:57:14.273Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-10T21:13:31.307Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-10T19:58:48.768Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
