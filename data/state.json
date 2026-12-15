@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-15T20:12:56.915Z",
+ "lastRun": "2026-12-15T21:27:05.949Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25nMVpXTjROMFpyUmxFeFptMTFNWFIxU2xReldYYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2toTFYzZzVkM2RoTkdSR1NVVTNNelJPU25KQmJVRRAB",
   "date": "2026-12-15",
-  "author": "Andrew Okukura"
+  "author": "Cosmin Lungu"
  },
  "runs": [
+  {
+   "at": "2026-12-15T21:27:05.949Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-15T20:12:56.915Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-11T13:19:09.814Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
