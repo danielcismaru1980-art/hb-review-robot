@@ -1,5 +1,55 @@
 [
  {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25nMVpXTjROMFpyUmxFeFptMTFNWFIxU2xReldYYxAB",
+  "author": "Andrew Okukura",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 35 de minute, la \nGoogle",
+  "text": "Fanel ne-a servit super bine, chiar si cu pana de curent...",
+  "fetchedAt": "2026-12-15T20:12:56.915Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwUFNERkJYMjVFY0VkVlJYUlFZbFoyWDNOd2NXYxAB",
+  "author": "Matt",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 38 de minute, la \nGoogle",
+  "text": "Ne-am distrat de minune aici. Chiar și atunci când s-au stins luminile!",
+  "fetchedAt": "2026-12-15T20:12:56.915Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2taTlVEQk9aRm8wVGxneWVsZ3hkRFJHV1c5TFpuYxAB",
+  "author": "Stefanov Andrei",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 2 ore, la \nGoogle",
+  "text": "Exception service din partea lui Stefan Marius",
+  "fetchedAt": "2026-12-15T20:12:56.915Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25RNGFqRXhWalo2UmpGYVdFNDBWalJZVm1Jd1RVRRAB",
+  "author": "Tudor Arhir",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 2 ore, la \nGoogle",
+  "text": "Stefan Marius. Serviciu excelent",
+  "fetchedAt": "2026-12-15T20:12:56.915Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoR1NVUjZhVTV6ZWxORloyNW5VVGx0T1hkQ1QxRRAB",
+  "author": "Prodan Eduard",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 2 ore, la \nGoogle",
+  "text": "Stefan Marius top top top",
+  "fetchedAt": "2026-12-15T20:12:56.915Z"
+ },
+ {
   "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2eHJXZTJRRRAB",
   "author": "Bora Oztekin",
   "stars": 5,

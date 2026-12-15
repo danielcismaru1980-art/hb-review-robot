@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-15T17:39:33.855Z",
- "lastNew": 4,
+ "lastRun": "2026-12-15T20:12:56.915Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2eHJXZTJRRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25nMVpXTjROMFpyUmxFeFptMTFNWFIxU2xReldYYxAB",
   "date": "2026-12-15",
-  "author": "Bora Oztekin"
+  "author": "Andrew Okukura"
  },
  "runs": [
+  {
+   "at": "2026-12-15T20:12:56.915Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-15T17:39:33.855Z",
    "new": 4,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-11T13:19:09.814Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-11T11:48:34.322Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
