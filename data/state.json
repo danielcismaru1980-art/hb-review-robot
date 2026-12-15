@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-15T12:28:55.986Z",
- "lastNew": 2,
+ "lastRun": "2026-12-15T14:24:03.047Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVVJXTllXa2hJU0RBeVJuaEVXVTFuTFZCd1RVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGeFN6STRaMjQzVFc5ek5FNWZPVE5IUkVaR00xRRAB",
   "date": "2026-12-15",
-  "author": "Cristina Bolnavu"
+  "author": "Meda Iordan (Borcescu)"
  },
  "runs": [
+  {
+   "at": "2026-12-15T14:24:03.047Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-15T12:28:55.986Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-10T21:13:31.307Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
