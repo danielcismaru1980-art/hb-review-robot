@@ -1,5 +1,55 @@
 [
  {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxeVJIbEpPVTVhT0ZVNVZtYzNaelp0U21ScVFVRRAB",
+  "author": "Maria-Georgeta Stoian",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 29 de minute, la \nGoogle",
+  "text": "Excepțională locație, extraordinar meniu, servire impecabila datorită Oanei! Vin reveni cu siguranță!",
+  "fetchedAt": "2026-12-15T16:00:50.037Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwU1YyUkhUMkpJVXpkcWMySlZWa2t0YkhvelgwRRAB",
+  "author": "BLUE MOON",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 29 de minute, la \nGoogle",
+  "text": "Mulțumim pentru servirea ireproșabilă din partea Oanei!",
+  "fetchedAt": "2026-12-15T16:00:50.037Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOaVgzWlBjWE5EVHpKdVUxQlZkbkoyUm5OUFRtYxAB",
+  "author": "Luigi",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 55 de minute, la \nGoogle",
+  "text": "Mâncare și servire foarte bune, cu preparate de cea mai bună calitate, servite într-o ambianță plăcută, atrăgătoare. Recomandăm cu încredere.",
+  "fetchedAt": "2026-12-15T16:00:50.037Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT20xUWJEWjRha1ptUzFGVlJISmZTVTl1WWtaNGRWRRAB",
+  "author": "Anca Epure",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 55 de minute, la \nGoogle",
+  "text": "Servire ireproșabilă Fanel!",
+  "fetchedAt": "2026-12-15T16:00:50.037Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGdWNFVkNVVFJWUVhWeGVHZzRSMmRXY0dobmVIYxAB",
+  "author": "CRISTINA GRECU",
+  "stars": 5,
+  "date": "2026-12-15",
+  "approx": false,
+  "rel": "acum 56 de minute, la \nGoogle",
+  "text": "Servirea promta, mancarea foarte buna, iar dl ospatar Fane a fost foarte atent cu noi. Recomand cu caldura aceasta locatie!",
+  "fetchedAt": "2026-12-15T16:00:50.037Z"
+ },
+ {
   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGeFN6STRaMjQzVFc5ek5FNWZPVE5IUkVaR00xRRAB",
   "author": "Meda Iordan (Borcescu)",
   "stars": 5,
