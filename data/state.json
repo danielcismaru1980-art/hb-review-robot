@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T05:23:46.782Z",
+ "lastRun": "2026-12-16T10:49:11.863Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25aSlpHbGhlVkpQYjFCeE5tWm5jazFLYmtseE1sRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVE5uQkxTekpXUjA5UFJFSlFVMUZRY201TWRXYxAB",
   "date": "2026-12-16",
-  "author": "Alexandru Gurita"
+  "author": "Darius Nestoriuc"
  },
  "runs": [
+  {
+   "at": "2026-12-16T10:49:11.863Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T05:23:46.782Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-11T16:42:48.693Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
