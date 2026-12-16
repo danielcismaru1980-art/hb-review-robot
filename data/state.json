@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T11:37:42.517Z",
+ "lastRun": "2026-12-16T12:25:06.236Z",
  "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GeFRVNDVaVkJ3YTE5RVNEVmZPRGx3TnpaaGIzYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25wVlFuSXRRVWhFWWtsS1NrVjNSVEJ6TmxndGFXYxAB",
   "date": "2026-12-16",
-  "author": "Pralea Andrei"
+  "author": "Corina Borodan"
  },
  "runs": [
+  {
+   "at": "2026-12-16T12:25:06.236Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T11:37:42.517Z",
    "new": 3,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-11T21:58:32.286Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-11T20:52:28.474Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
