@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T20:38:47.363Z",
- "lastNew": 1,
+ "lastRun": "2026-12-16T21:21:21.930Z",
+ "lastNew": 3,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VFUzaDZhRkJwUTBkR1NYTjJhVEl5U2psR01VRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVMVZrZGZSVU5qTkdWbFdWbHZVRlpJVUVsS1YwRRAB",
   "date": "2026-12-16",
-  "author": "Parvan Marius"
+  "author": "Lorin Dumitru"
  },
  "runs": [
+  {
+   "at": "2026-12-16T21:21:21.930Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-16T20:38:47.363Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-12T20:19:25.656Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
