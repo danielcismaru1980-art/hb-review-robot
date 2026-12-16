@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-15T21:27:05.949Z",
- "lastNew": 5,
+ "lastRun": "2026-12-16T05:23:46.782Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2toTFYzZzVkM2RoTkdSR1NVVTNNelJPU25KQmJVRRAB",
-  "date": "2026-12-15",
-  "author": "Cosmin Lungu"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25aSlpHbGhlVkpQYjFCeE5tWm5jazFLYmtseE1sRRAB",
+  "date": "2026-12-16",
+  "author": "Alexandru Gurita"
  },
  "runs": [
+  {
+   "at": "2026-12-16T05:23:46.782Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-15T21:27:05.949Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-11T16:42:48.693Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-11T15:08:30.698Z",
    "new": 2,
    "seen": 5,
    "reachedMark": true
