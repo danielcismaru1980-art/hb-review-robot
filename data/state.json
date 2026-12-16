@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T12:25:06.236Z",
- "lastNew": 3,
+ "lastRun": "2026-12-16T13:29:15.510Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25wVlFuSXRRVWhFWWtsS1NrVjNSVEJ6TmxndGFXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2psNk5VWktibXR5TVRSclVHRmtPVkJQVlMxVkxXYxAB",
   "date": "2026-12-16",
-  "author": "Corina Borodan"
+  "author": "Aleexenco Vladimirescu"
  },
  "runs": [
+  {
+   "at": "2026-12-16T13:29:15.510Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-16T12:25:06.236Z",
    "new": 3,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-11T21:58:32.286Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
