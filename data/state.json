@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T10:49:11.863Z",
- "lastNew": 1,
+ "lastRun": "2026-12-16T11:37:42.517Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVE5uQkxTekpXUjA5UFJFSlFVMUZRY201TWRXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GeFRVNDVaVkJ3YTE5RVNEVmZPRGx3TnpaaGIzYxAB",
   "date": "2026-12-16",
-  "author": "Darius Nestoriuc"
+  "author": "Pralea Andrei"
  },
  "runs": [
+  {
+   "at": "2026-12-16T11:37:42.517Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T10:49:11.863Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-11T19:37:47.529Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
