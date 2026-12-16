@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T19:58:42.407Z",
- "lastNew": 5,
+ "lastRun": "2026-12-16T20:38:47.363Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT210eFNWZHBlRUpCU1VSWGVGazBYMlozUTFSYVYyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VFUzaDZhRkJwUTBkR1NYTjJhVEl5U2psR01VRRAB",
   "date": "2026-12-16",
-  "author": "Eugen Predescu"
+  "author": "Parvan Marius"
  },
  "runs": [
+  {
+   "at": "2026-12-16T20:38:47.363Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T19:58:42.407Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-12T20:19:25.656Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-12T18:57:26.174Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
