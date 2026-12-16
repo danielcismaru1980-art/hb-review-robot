@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T13:29:15.510Z",
- "lastNew": 2,
+ "lastRun": "2026-12-16T14:23:15.443Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2psNk5VWktibXR5TVRSclVHRmtPVkJQVlMxVkxXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sTGFGaGpXVFpJV1VjME16Qk1jbWxMYm1vMk9IYxAB",
   "date": "2026-12-16",
-  "author": "Aleexenco Vladimirescu"
+  "author": "George Munteanu"
  },
  "runs": [
+  {
+   "at": "2026-12-16T14:23:15.443Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-16T13:29:15.510Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-11T23:05:09.546Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
