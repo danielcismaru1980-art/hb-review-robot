@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T18:33:03.970Z",
+ "lastRun": "2026-12-16T19:23:49.591Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkeWFHZFZjbnBrUW1wdWIzY3lUR1pTWDJ0VGRFRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25Nd2QwVXdPUzFxZWtKNVRHRklaREJZUm5oQlZrRRAB",
   "date": "2026-12-16",
-  "author": "Narcisa Tudor"
+  "author": "Magdalena Rossi"
  },
  "runs": [
+  {
+   "at": "2026-12-16T19:23:49.591Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-16T18:33:03.970Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-12T16:44:44.085Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-12T15:42:13.709Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": true
   }
