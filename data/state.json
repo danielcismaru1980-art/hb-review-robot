@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T15:55:10.537Z",
- "lastNew": 3,
+ "lastRun": "2026-12-16T17:13:43.420Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25sTGFGaGpXVFpJV1VjME16Qk1jbWxMYm1vMk9IYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWUmFteHhWRGx3TVdsUFQxaGFMVzgwWjFjM2EwRRAB",
   "date": "2026-12-16",
-  "author": "George Munteanu"
+  "author": "Steluta Tath"
  },
  "runs": [
+  {
+   "at": "2026-12-16T17:13:43.420Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-16T15:55:10.537Z",
    "new": 3,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-12T14:40:25.178Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-12T13:15:08.634Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
