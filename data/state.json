@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-16T14:23:15.443Z",
- "lastNew": 5,
+ "lastRun": "2026-12-16T15:55:10.537Z",
+ "lastNew": 3,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
@@ -11,6 +11,12 @@
   "author": "George Munteanu"
  },
  "runs": [
+  {
+   "at": "2026-12-16T15:55:10.537Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T14:23:15.443Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-12T11:59:16.141Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
