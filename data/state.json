@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T11:19:05.671Z",
+ "lastRun": "2026-12-17T12:04:53.177Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2todFgzbDVkQzF5Umtac2J6Wmpibk5xUmtobVYxRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKWFRYaDRXVkJuYjI0eVQwWmZZbVJXU1ZScVRFRRAB",
   "date": "2026-12-17",
-  "author": "Nelutu Grosu"
+  "author": "Diana Ghinda"
  },
  "runs": [
+  {
+   "at": "2026-12-17T12:04:53.177Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-17T11:19:05.671Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-13T15:40:12.547Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
