@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T21:18:47.095Z",
- "lastNew": 5,
+ "lastRun": "2026-12-17T22:01:35.798Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSaGJqaFhiR2RqTVdaU1NtdEVObGN6VTNaYVFtYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V2JYRlNlWFIyZGtRMllrMVhWbGxTUmtOdVFXYxAB",
   "date": "2026-12-17",
-  "author": "Mirko M&G G"
+  "author": "Leonid Catararu"
  },
  "runs": [
+  {
+   "at": "2026-12-17T22:01:35.798Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T21:18:47.095Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-14T10:05:33.803Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
