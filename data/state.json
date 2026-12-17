@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T14:05:51.811Z",
- "lastNew": 2,
+ "lastRun": "2026-12-17T14:56:20.924Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25WVVUzTm1NMTlZUVY4ek9GSnNNMnBxVWpkMFJXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOallWbFRVbkpYWWpsb1FtcHZOMlZXVVdseGRIYxAB",
   "date": "2026-12-17",
-  "author": "Diana"
+  "author": "dan gheorghe"
  },
  "runs": [
+  {
+   "at": "2026-12-17T14:56:20.924Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T14:05:51.811Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-13T18:42:38.555Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
