@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T22:01:35.798Z",
- "lastNew": 1,
+ "lastRun": "2026-12-17T22:43:55.842Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V2JYRlNlWFIyZGtRMllrMVhWbGxTUmtOdVFXYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SeGFHcFVURmhJZGxFMWJXcFNSV3BWYVhkSVNHYxAB",
   "date": "2026-12-17",
-  "author": "Leonid Catararu"
+  "author": "Carme Cristina Tilica"
  },
  "runs": [
+  {
+   "at": "2026-12-17T22:43:55.842Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T22:01:35.798Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-14T14:03:00.237Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
