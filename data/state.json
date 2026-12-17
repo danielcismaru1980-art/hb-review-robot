@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T08:11:24.264Z",
- "lastNew": 1,
+ "lastRun": "2026-12-17T09:00:34.246Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOcGNHSnlRVmt4V0V4RlFUVk9jVjlSWnpKSlpsRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2todFgzbDVkQzF5Umtac2J6Wmpibk5xUmtobVYxRRAB",
   "date": "2026-12-17",
-  "author": "Georgiana Pirjol"
+  "author": "Nelutu Grosu"
  },
  "runs": [
+  {
+   "at": "2026-12-17T09:00:34.246Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-17T08:11:24.264Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-13T12:46:02.871Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
