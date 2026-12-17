@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T17:46:23.750Z",
- "lastNew": 1,
+ "lastRun": "2026-12-17T19:26:21.251Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2paV1p6WlBNMVppVkVvM01tcGFkazAzYVcxa09IYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V2JYRlNlWFIyZGtRMllrMVhWbGxTUmtOdVFXYxAB",
   "date": "2026-12-17",
-  "author": "Amedeo Anton"
+  "author": "Leonid Catararu"
  },
  "runs": [
+  {
+   "at": "2026-12-17T19:26:21.251Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T17:46:23.750Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-14T05:20:23.737Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
