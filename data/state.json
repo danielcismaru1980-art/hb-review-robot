@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T14:56:20.924Z",
- "lastNew": 1,
+ "lastRun": "2026-12-17T17:10:38.783Z",
+ "lastNew": 4,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOallWbFRVbkpYWWpsb1FtcHZOMlZXVVdseGRIYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOc2RqTk5UQzB0VVhCRGFrVkRkWGxpU0ZWRU4zYxAB",
   "date": "2026-12-17",
-  "author": "dan gheorghe"
+  "author": "Toni Petrescu"
  },
  "runs": [
+  {
+   "at": "2026-12-17T17:10:38.783Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T14:56:20.924Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-13T20:56:23.065Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-13T20:00:14.019Z",
-   "new": 5,
    "seen": 5,
    "reachedMark": false
   }
