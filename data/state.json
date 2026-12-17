@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-16T22:06:57.493Z",
- "lastNew": 2,
+ "lastRun": "2026-12-17T00:41:45.005Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VFUzaDZhRkJwUTBkR1NYTjJhVEl5U2psR01VRRAB",
-  "date": "2026-12-16",
-  "author": "Parvan Marius"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFeFNuWjZSbWxYU2xFMGIwaEtURmN5UmkxUFVtYxAB",
+  "date": "2026-12-17",
+  "author": "Victor Niculae"
  },
  "runs": [
+  {
+   "at": "2026-12-17T00:41:45.005Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-16T22:06:57.493Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-12T22:41:15.108Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
