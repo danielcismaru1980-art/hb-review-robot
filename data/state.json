@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T17:10:38.783Z",
- "lastNew": 4,
+ "lastRun": "2026-12-17T17:46:23.750Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOc2RqTk5UQzB0VVhCRGFrVkRkWGxpU0ZWRU4zYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2paV1p6WlBNMVppVkVvM01tcGFkazAzYVcxa09IYxAB",
   "date": "2026-12-17",
-  "author": "Toni Petrescu"
+  "author": "Amedeo Anton"
  },
  "runs": [
+  {
+   "at": "2026-12-17T17:46:23.750Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-17T17:10:38.783Z",
    "new": 4,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-14T05:20:23.737Z",
    "new": 1,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-13T20:56:23.065Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": false
   }
