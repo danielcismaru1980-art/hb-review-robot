@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-18T20:16:45.203Z",
- "lastNew": 4,
+ "lastRun": "2026-12-18T23:49:20.747Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
@@ -11,6 +11,12 @@
   "author": "WolFy"
  },
  "runs": [
+  {
+   "at": "2026-12-18T23:49:20.747Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-18T20:16:45.203Z",
    "new": 4,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-15T16:00:50.037Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-15T14:24:03.047Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
