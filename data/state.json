@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-18T01:40:13.022Z",
+ "lastRun": "2026-12-18T13:59:28.297Z",
  "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21ORk5VdFpUVmQ0YTBGV2NEUkxXWGd3V2xscE5IYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25oSVNWRTVhVVJsV25CUFJIWlVaMDh5UlhWR1RVRRAB",
   "date": "2026-12-18",
-  "author": "Carla Anita"
+  "author": "Nicoleta Geanina Neacșu"
  },
  "runs": [
+  {
+   "at": "2026-12-18T13:59:28.297Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-18T01:40:13.022Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-14T19:14:39.090Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
