@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-18T18:45:38.474Z",
+ "lastRun": "2026-12-18T20:16:45.203Z",
  "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSNmVVYzRhSHBWVW1Ka1ZIWlBSbm95VjFsck1tYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4d1praDZhVVpEVUhSRGNESkJSa2hNWVdWSk1YYxAB",
   "date": "2026-12-18",
-  "author": "Szilard Dem"
+  "author": "WolFy"
  },
  "runs": [
+  {
+   "at": "2026-12-18T20:16:45.203Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-18T18:45:38.474Z",
    "new": 4,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-15T12:28:55.986Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
