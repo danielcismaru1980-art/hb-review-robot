@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-17T22:43:55.842Z",
- "lastNew": 2,
+ "lastRun": "2026-12-18T01:40:13.022Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SeGFHcFVURmhJZGxFMWJXcFNSV3BWYVhkSVNHYxAB",
-  "date": "2026-12-17",
-  "author": "Carme Cristina Tilica"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21ORk5VdFpUVmQ0YTBGV2NEUkxXWGd3V2xscE5IYxAB",
+  "date": "2026-12-18",
+  "author": "Carla Anita"
  },
  "runs": [
+  {
+   "at": "2026-12-18T01:40:13.022Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-17T22:43:55.842Z",
    "new": 2,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-14T19:14:39.090Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-14T17:45:46.844Z",
-   "new": 2,
    "seen": 5,
    "reachedMark": true
   }
