@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-18T13:59:28.297Z",
- "lastNew": 1,
+ "lastRun": "2026-12-18T14:44:47.851Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25oSVNWRTVhVVJsV25CUFJIWlVaMDh5UlhWR1RVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrMFJHcHRNM0ZSTVRWb1NGaG1NWEk1TFdGNmFrRRAB",
   "date": "2026-12-18",
-  "author": "Nicoleta Geanina Neacșu"
+  "author": "Daniela Barbu"
  },
  "runs": [
+  {
+   "at": "2026-12-18T14:44:47.851Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-18T13:59:28.297Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-14T21:44:23.223Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-14T20:42:19.570Z",
-   "new": 5,
    "seen": 5,
    "reachedMark": false
   }
