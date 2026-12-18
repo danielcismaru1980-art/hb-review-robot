@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-18T14:44:47.851Z",
- "lastNew": 5,
+ "lastRun": "2026-12-18T15:25:20.648Z",
+ "lastNew": 3,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xrMFJHcHRNM0ZSTVRWb1NGaG1NWEk1TFdGNmFrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxbVdUWjVjbkZvUkdsRFF5MTNkMkZVV0ZwNGRsRRAB",
   "date": "2026-12-18",
-  "author": "Daniela Barbu"
+  "author": "Daniela Dima"
  },
  "runs": [
+  {
+   "at": "2026-12-18T15:25:20.648Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-18T14:44:47.851Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-14T21:44:23.223Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
