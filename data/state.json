@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-19T19:13:56.847Z",
+ "lastRun": "2026-12-19T22:14:07.179Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSMlpuRlBUWGxVVVZWb1R6QkZTbFZyTlUwNVYzYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKV2RsZE5NVW80UjFoeFJYRjJRakZMUkdoeFZFRRAB",
   "date": "2026-12-19",
-  "author": "Damian Gageanu"
+  "author": "Andreea Charalambous"
  },
  "runs": [
+  {
+   "at": "2026-12-19T22:14:07.179Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-19T19:13:56.847Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-15T21:27:05.949Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
