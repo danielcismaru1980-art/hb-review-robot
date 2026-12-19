@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-18T23:49:20.747Z",
- "lastNew": 2,
+ "lastRun": "2026-12-19T09:52:48.838Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2w4d1praDZhVVpEVUhSRGNESkJSa2hNWVdWSk1YYxAB",
-  "date": "2026-12-18",
-  "author": "WolFy"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dVJEWjNhRmRqY0hZdFJISXhUSFY1VVhvdFNGRRAB",
+  "date": "2026-12-19",
+  "author": "Amit Goldenberg"
  },
  "runs": [
+  {
+   "at": "2026-12-19T09:52:48.838Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-18T23:49:20.747Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-15T16:00:50.037Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
