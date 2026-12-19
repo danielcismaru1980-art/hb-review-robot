@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-19T09:52:48.838Z",
- "lastNew": 1,
+ "lastRun": "2026-12-19T15:22:24.968Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dVJEWjNhRmRqY0hZdFJISXhUSFY1VVhvdFNGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21wbVJXOVRPRUpLYUhKMWVUaHZOVTVuV0hoVk1IYxAB",
   "date": "2026-12-19",
-  "author": "Amit Goldenberg"
+  "author": "Alex Marin"
  },
  "runs": [
+  {
+   "at": "2026-12-19T15:22:24.968Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-19T09:52:48.838Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 5,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-15T17:39:33.855Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
