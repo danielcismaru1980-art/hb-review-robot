@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-20T20:45:11.579Z",
- "lastNew": 5,
+ "lastRun": "2026-12-20T23:56:48.962Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwc05sUkxjVk5yU1hKVkxWa3hUMGsxYzI1SFNFRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMFEwSk9abE5aVURWME5tMTNlVWREUmxWRU4zYxAB",
   "date": "2026-12-20",
-  "author": "Gabriela Iacob"
+  "author": "Alex Ilies"
  },
  "runs": [
+  {
+   "at": "2026-12-20T23:56:48.962Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-20T20:45:11.579Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-16T14:23:15.443Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
