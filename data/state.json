@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-19T22:14:07.179Z",
- "lastNew": 5,
+ "lastRun": "2026-12-20T01:03:36.516Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKV2RsZE5NVW80UjFoeFJYRjJRakZMUkdoeFZFRRAB",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "author": "Andreea Charalambous"
  },
  "runs": [
+  {
+   "at": "2026-12-20T01:03:36.516Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-19T22:14:07.179Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-16T10:49:11.863Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-16T05:23:46.782Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
