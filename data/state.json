@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-20T12:45:15.614Z",
+ "lastRun": "2026-12-20T17:31:33.561Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4d1FVd3hiVkZOV1dSV00zWTVTMmxHT1cxRWIyYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMVZrZG9NSHBOUjJoU1RsZDNUVVE0TmxWRlNsRRAB",
   "date": "2026-12-20",
-  "author": "Lucian Tarta"
+  "author": "Elin Hagicalil"
  },
  "runs": [
+  {
+   "at": "2026-12-20T17:31:33.561Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-20T12:45:15.614Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 2,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-16T12:25:06.236Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
