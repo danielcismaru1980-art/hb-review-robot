@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-20T06:18:52.428Z",
- "lastNew": 1,
+ "lastRun": "2026-12-20T12:45:15.614Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxRmRuRk5WVGxqVUhBelJtNTJXbGRSYkY5MVJrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4d1FVd3hiVkZOV1dSV00zWTVTMmxHT1cxRWIyYxAB",
   "date": "2026-12-20",
-  "author": "Cornel Vintilescu"
+  "author": "Lucian Tarta"
  },
  "runs": [
+  {
+   "at": "2026-12-20T12:45:15.614Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-20T06:18:52.428Z",
    "new": 1,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-16T12:25:06.236Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-16T11:37:42.517Z",
    "new": 3,
    "seen": 5,
    "reachedMark": true
