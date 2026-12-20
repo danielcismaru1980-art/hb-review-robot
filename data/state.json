@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-20T01:03:36.516Z",
+ "lastRun": "2026-12-20T06:18:52.428Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKV2RsZE5NVW80UjFoeFJYRjJRakZMUkdoeFZFRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxRmRuRk5WVGxqVUhBelJtNTJXbGRSYkY5MVJrRRAB",
   "date": "2026-12-20",
-  "author": "Andreea Charalambous"
+  "author": "Cornel Vintilescu"
  },
  "runs": [
+  {
+   "at": "2026-12-20T06:18:52.428Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-20T01:03:36.516Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-16T11:37:42.517Z",
    "new": 3,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-16T10:49:11.863Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
