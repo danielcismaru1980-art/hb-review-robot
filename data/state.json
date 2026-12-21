@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-20T23:56:48.962Z",
- "lastNew": 1,
+ "lastRun": "2026-12-21T12:22:06.513Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMFEwSk9abE5aVURWME5tMTNlVWREUmxWRU4zYxAB",
-  "date": "2026-12-20",
-  "author": "Alex Ilies"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21sek5sVlZiMkZrUzJKS1JXTXRhbUZHUVU5RVRWRRAB",
+  "date": "2026-12-21",
+  "author": "Karin Petrescu"
  },
  "runs": [
+  {
+   "at": "2026-12-21T12:22:06.513Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-20T23:56:48.962Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-16T15:55:10.537Z",
-   "new": 3,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
