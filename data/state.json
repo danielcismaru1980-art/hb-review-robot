@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-21T12:22:06.513Z",
+ "lastRun": "2026-12-21T21:13:59.783Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21sek5sVlZiMkZrUzJKS1JXTXRhbUZHUVU5RVRWRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2psSFFVTkJNRjgyUlRscFlreHpTbFppWlhrMlZYYxAB",
   "date": "2026-12-21",
-  "author": "Karin Petrescu"
+  "author": "iulian dracea"
  },
  "runs": [
+  {
+   "at": "2026-12-21T21:13:59.783Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-21T12:22:06.513Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-16T18:33:03.970Z",
    "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-16T17:13:43.420Z",
-   "new": 4,
    "seen": 5,
    "reachedMark": false
   }
