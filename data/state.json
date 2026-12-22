@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-21T21:13:59.783Z",
- "lastNew": 5,
+ "lastRun": "2026-12-22T02:42:25.741Z",
+ "lastNew": 3,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2psSFFVTkJNRjgyUlRscFlreHpTbFppWlhrMlZYYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21wa2NIbGFWbGhKWTI5SVZUQjNMVXM0Tm5GbVRsRRAB",
   "date": "2026-12-21",
-  "author": "iulian dracea"
+  "author": "Cristi Csibi"
  },
  "runs": [
+  {
+   "at": "2026-12-22T02:42:25.741Z",
+   "new": 3,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-21T21:13:59.783Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-16T19:23:49.591Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-16T18:33:03.970Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false
