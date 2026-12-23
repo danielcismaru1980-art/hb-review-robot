@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-22T22:17:51.192Z",
- "lastNew": 1,
+ "lastRun": "2026-12-23T16:38:04.226Z",
+ "lastNew": 2,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "ChdDSUhNMG9nS0VJQ0FnSURMNzgzQnFnRRAB",
-  "date": "2026-12-22",
-  "author": "Alexandra Cirlan"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMGVteEtjVUpZYUZKTE1ITnZVbmxEYm5kMVgwRRAB",
+  "date": "2026-12-23",
+  "author": "Adina Dudau"
  },
  "runs": [
+  {
+   "at": "2026-12-23T16:38:04.226Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-22T22:17:51.192Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 3,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-16T20:38:47.363Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
