@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-23T21:36:18.931Z",
- "lastNew": 5,
+ "lastRun": "2026-12-24T01:55:50.502Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGR1YwcHlNR050YlRKS05WSmpUMTlpYkZZMGVGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25ORVNqZHFkemh2VDA4eWFtMW1WREpRVG04dGJFRRAB",
   "date": "2026-12-23",
-  "author": "Stella Petrescu"
+  "author": "Silviu Mirancea"
  },
  "runs": [
+  {
+   "at": "2026-12-24T01:55:50.502Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-23T21:36:18.931Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-16T22:06:57.493Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
