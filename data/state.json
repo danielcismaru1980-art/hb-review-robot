@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-24T08:22:10.250Z",
+ "lastRun": "2026-12-26T14:04:30.702Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2poTk1VWjFPRFpzTjNGb1lqTkNPR3RTTnpRemQzYxAB",
-  "date": "2026-12-24",
-  "author": "Paula Turcu (dasupercatz)"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25GcE5HeGhNUzA1UzNNdGRsQm9aMVZxYlZkUk9FRRAB",
+  "date": "2026-12-26",
+  "author": "Ionel Raducanu"
  },
  "runs": [
+  {
+   "at": "2026-12-26T14:04:30.702Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-24T08:22:10.250Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-17T04:37:33.833Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
