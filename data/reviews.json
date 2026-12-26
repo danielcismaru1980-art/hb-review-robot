@@ -1,5 +1,55 @@
 [
  {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5d1pWbzVSWGRaTWpoMVJtczJORkIyTmpSdmIwRRAB",
+  "author": "Catalin Fuioaga",
+  "stars": 5,
+  "date": "2026-12-26",
+  "approx": true,
+  "rel": "adineauri, la \nGoogle",
+  "text": "",
+  "fetchedAt": "2026-12-26T18:51:34.044Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xZMVZGUmxOREY0VFc5UlpXazNNVWhzT0V3eE1VRRAB",
+  "author": "vivi corocea",
+  "stars": 5,
+  "date": "2026-12-26",
+  "approx": false,
+  "rel": "acum 24 de minute, la \nGoogle",
+  "text": "Foarte frumos! Mulțumesc Mihaela Enache",
+  "fetchedAt": "2026-12-26T18:51:34.044Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxV1RYVk1NVGxxY3psV1RUWTNObFZRYVZVek5sRRAB",
+  "author": "Alexandru Corocea",
+  "stars": 4,
+  "date": "2026-12-26",
+  "approx": false,
+  "rel": "acum 24 de minute, la \nGoogle",
+  "text": "Mihaela Enache ne-a servit si a fost ok",
+  "fetchedAt": "2026-12-26T18:51:34.044Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wc1h6VjZiRmx5VEhkcFowbFBiRE5zV0VSV1dVRRAB",
+  "author": "Vlad Dumitrescu",
+  "stars": 5,
+  "date": "2026-12-26",
+  "approx": false,
+  "rel": "acum 25 de minute, la \nGoogle",
+  "text": "Foarte buna servirea. Multumim Mihaela Enache!",
+  "fetchedAt": "2026-12-26T18:51:34.044Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSYVkyRmZWMEpzVTNSTVgyZHZhbVZDZVcxS1lrRRAB",
+  "author": "mishel",
+  "stars": 5,
+  "date": "2026-12-26",
+  "approx": false,
+  "rel": "acum 3 ore, la \nGoogle",
+  "text": "",
+  "fetchedAt": "2026-12-26T18:51:34.044Z"
+ },
+ {
   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GcE5HeGhNUzA1UzNNdGRsQm9aMVZxYlZkUk9FRRAB",
   "author": "Ionel Raducanu",
   "stars": 5,

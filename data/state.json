@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-26T14:04:30.702Z",
- "lastNew": 1,
+ "lastRun": "2026-12-26T18:51:34.044Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25GcE5HeGhNUzA1UzNNdGRsQm9aMVZxYlZkUk9FRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5d1pWbzVSWGRaTWpoMVJtczJORkIyTmpSdmIwRRAB",
   "date": "2026-12-26",
-  "author": "Ionel Raducanu"
+  "author": "Catalin Fuioaga"
  },
  "runs": [
+  {
+   "at": "2026-12-26T18:51:34.044Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-26T14:04:30.702Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-17T09:00:34.246Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-17T08:11:24.264Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
