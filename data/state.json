@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-27T15:25:17.755Z",
+ "lastRun": "2026-12-27T19:56:32.167Z",
  "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkWFZqQTFSRmhZTW1SVGFXWnFOa3QwUWtKV2JrRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tveVlYVmpTVTAwVVdsWFFXZFpSSE5RY204eWRtYxAB",
   "date": "2026-12-27",
-  "author": "maria cristina"
+  "author": "Bogdan Serban"
  },
  "runs": [
+  {
+   "at": "2026-12-27T19:56:32.167Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-27T15:25:17.755Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-17T12:04:53.177Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-17T11:19:05.671Z",
    "new": 1,
    "seen": 5,
    "reachedMark": true
