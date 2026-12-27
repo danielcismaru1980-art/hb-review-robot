@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-27T19:56:32.167Z",
- "lastNew": 5,
+ "lastRun": "2026-12-27T23:32:49.867Z",
+ "lastNew": 1,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tveVlYVmpTVTAwVVdsWFFXZFpSSE5RY204eWRtYxAB",
-  "date": "2026-12-27",
-  "author": "Bogdan Serban"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2twVWJXUk1VR1ZIYVRCcFJYTjFRV2hUYkdGNFVWRRAB",
+  "date": "2026-12-28",
+  "author": "Silviu Augustin Raicu"
  },
  "runs": [
+  {
+   "at": "2026-12-27T23:32:49.867Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-27T19:56:32.167Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-17T13:01:32.291Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-17T12:04:53.177Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": true
   }
