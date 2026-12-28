@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-28T12:07:17.484Z",
- "lastNew": 1,
+ "lastRun": "2026-12-28T22:27:10.874Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCNVlsTm5TbDlsWW5FM1VsbElaM0l5UWxReFFVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SR1VUUkxjMDFFZVRaeWQwWm1Na1YyZEhCSFVtYxAB",
   "date": "2026-12-28",
-  "author": "Barrachina BaRRuKa"
+  "author": "daniela mocanu"
  },
  "runs": [
+  {
+   "at": "2026-12-28T22:27:10.874Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-28T12:07:17.484Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-17T14:05:51.811Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
