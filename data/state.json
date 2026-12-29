@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-29T12:55:59.948Z",
- "lastNew": 3,
+ "lastRun": "2026-12-29T20:38:48.414Z",
+ "lastNew": 5,
  "lastSeen": 5,
- "reachedMark": true,
+ "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21sTFUxODFNWE5sVW1Ka1UxOWZSRFJ2WlU4dGNHYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT25GMFJGSlplR1k0TUdadVRpMDVaVXR0TWxGRldYYxAB",
   "date": "2026-12-29",
-  "author": "Lau T"
+  "author": "Lulu Boutique"
  },
  "runs": [
+  {
+   "at": "2026-12-29T20:38:48.414Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-29T12:55:59.948Z",
    "new": 3,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-17T19:26:21.251Z",
    "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-17T17:46:23.750Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": false
   }
