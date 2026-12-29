@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-28T22:27:10.874Z",
- "lastNew": 5,
+ "lastRun": "2026-12-29T04:21:23.278Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25SR1VUUkxjMDFFZVRaeWQwWm1Na1YyZEhCSFVtYxAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21aalNHRkZkMnBvVkd3ek5XMVVlSGhwU0hKMUxXYxAB",
   "date": "2026-12-28",
-  "author": "daniela mocanu"
+  "author": "Paul Greavu"
  },
  "runs": [
+  {
+   "at": "2026-12-29T04:21:23.278Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-28T22:27:10.874Z",
    "new": 5,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-17T17:10:38.783Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-17T14:56:20.924Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": false
   }
