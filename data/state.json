@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-29T20:38:48.414Z",
- "lastNew": 5,
+ "lastRun": "2026-12-30T01:38:31.935Z",
+ "lastNew": 4,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT25GMFJGSlplR1k0TUdadVRpMDVaVXR0TWxGRldYYxAB",
-  "date": "2026-12-29",
-  "author": "Lulu Boutique"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaRFh5MTJRMkpXVlV0amNtMUZjV1ZuWHpkdk1tYxAB",
+  "date": "2026-12-30",
+  "author": "Elena Dumitrescu"
  },
  "runs": [
+  {
+   "at": "2026-12-30T01:38:31.935Z",
+   "new": 4,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-29T20:38:48.414Z",
    "new": 5,
@@ -241,12 +247,6 @@
   },
   {
    "at": "2026-12-17T21:18:47.095Z",
-   "new": 5,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-17T19:26:21.251Z",
    "new": 5,
    "seen": 5,
    "reachedMark": false

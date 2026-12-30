@@ -1,5 +1,45 @@
 [
  {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaRFh5MTJRMkpXVlV0amNtMUZjV1ZuWHpkdk1tYxAB",
+  "author": "Elena Dumitrescu",
+  "stars": 5,
+  "date": "2026-12-30",
+  "approx": false,
+  "rel": "acum 3 ore, la \nGoogle",
+  "text": "Mancarea a fost foarte buna, iar servirea gazdei Fanel a fost exceptionala!",
+  "fetchedAt": "2026-12-30T01:38:31.935Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21oUWExTkVWak16VDIxeWEyNHlVR2gwYlZGQlowRRAB",
+  "author": "Federico Mazzucato",
+  "stars": 5,
+  "date": "2026-12-30",
+  "approx": false,
+  "rel": "acum 3 ore, la \nGoogle",
+  "text": "Am venit din Italia și mi-a plăcut foarte mult mâncarea și serviciile de la Fanel.",
+  "fetchedAt": "2026-12-30T01:38:31.935Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pRNVpWVndiVGhwZUVOR2RFSnVRV04zTFZoTk4xRRAB",
+  "author": "Alexandra Căruțașu",
+  "stars": 5,
+  "date": "2026-12-30",
+  "approx": false,
+  "rel": "acum 3 ore, la \nGoogle",
+  "text": "Foarte faina locatia si Fanel a fost o gazda de exceptie!",
+  "fetchedAt": "2026-12-30T01:38:31.935Z"
+ },
+ {
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaU5uRklWVlJ1ZFV4SmRqRkxVRmhRTjNwalVrRRAB",
+  "author": "Mark Dragnev",
+  "stars": 5,
+  "date": "2026-12-30",
+  "approx": false,
+  "rel": "acum 3 ore, la \nGoogle",
+  "text": "",
+  "fetchedAt": "2026-12-30T01:38:31.935Z"
+ },
+ {
   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GMFJGSlplR1k0TUdadVRpMDVaVXR0TWxGRldYYxAB",
   "author": "Lulu Boutique",
   "stars": 5,
