@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-30T16:34:08.178Z",
- "lastNew": 4,
+ "lastRun": "2026-12-30T22:30:15.411Z",
+ "lastNew": 5,
  "lastSeen": 5,
  "reachedMark": false,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWR2FISlVjbUZUYmxaU1ZqRnRXa0ZxYWpGVUxVRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2taVGVXcHVaVU0wWW5CaVpqaEtNRU5WTldoc1RGRRAB",
   "date": "2026-12-30",
-  "author": "Mihaela Vlad"
+  "author": "Patrik Patty"
  },
  "runs": [
+  {
+   "at": "2026-12-30T22:30:15.411Z",
+   "new": 5,
+   "seen": 5,
+   "reachedMark": false
+  },
   {
    "at": "2026-12-30T16:34:08.178Z",
    "new": 4,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-17T22:43:55.842Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-17T22:01:35.798Z",
-   "new": 1,
    "seen": 5,
    "reachedMark": false
   }
