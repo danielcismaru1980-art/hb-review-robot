@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-31T02:59:04.382Z",
- "lastNew": 2,
+ "lastRun": "2026-12-31T10:31:45.604Z",
+ "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOd1luSlBUbHBVUTNCZkxUaGlhbVYzT1cxVlVVRRAB",
-  "date": "2026-12-30",
-  "author": "sozbear"
+  "id": "ChdDSUhNMG9nS0VJQ0FnSUNRdnRLTzNRRRAB",
+  "date": "2026-12-31",
+  "author": "Banica Mihai"
  },
  "runs": [
+  {
+   "at": "2026-12-31T10:31:45.604Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-31T02:59:04.382Z",
    "new": 2,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": false
-  },
-  {
-   "at": "2026-12-18T01:40:13.022Z",
-   "new": 1,
-   "seen": 5,
-   "reachedMark": true
   }
  ]
 }
