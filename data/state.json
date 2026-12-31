@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-30T22:30:15.411Z",
- "lastNew": 5,
+ "lastRun": "2026-12-31T02:59:04.382Z",
+ "lastNew": 2,
  "lastSeen": 5,
- "reachedMark": false,
+ "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2taVGVXcHVaVU0wWW5CaVpqaEtNRU5WTldoc1RGRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOd1luSlBUbHBVUTNCZkxUaGlhbVYzT1cxVlVVRRAB",
   "date": "2026-12-30",
-  "author": "Patrik Patty"
+  "author": "sozbear"
  },
  "runs": [
+  {
+   "at": "2026-12-31T02:59:04.382Z",
+   "new": 2,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-30T22:30:15.411Z",
    "new": 5,
@@ -244,12 +250,6 @@
    "new": 1,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-17T22:43:55.842Z",
-   "new": 2,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
