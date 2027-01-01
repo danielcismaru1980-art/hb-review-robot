@@ -1,16 +1,22 @@
 {
- "lastRun": "2026-12-31T23:40:40.765Z",
+ "lastRun": "2027-01-01T12:48:04.592Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1d01tUmpMVEpPZFhsbGF6Y3lhbWcxYkVRdFZFRRAB",
-  "date": "2026-12-31",
-  "author": "Stan. K"
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GQlRETjRURzF2T0RGQ1JrUXdWVTVrVUhkRGIwRRAB",
+  "date": "2027-01-01",
+  "author": "ZOICA CANDIT"
  },
  "runs": [
+  {
+   "at": "2027-01-01T12:48:04.592Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2026-12-31T23:40:40.765Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-18T18:45:38.474Z",
    "new": 4,
-   "seen": 5,
-   "reachedMark": false
-  },
-  {
-   "at": "2026-12-18T15:25:20.648Z",
-   "new": 3,
    "seen": 5,
    "reachedMark": false
   }
