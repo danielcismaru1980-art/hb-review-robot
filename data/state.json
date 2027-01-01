@@ -1,16 +1,22 @@
 {
- "lastRun": "2027-01-01T12:48:04.592Z",
+ "lastRun": "2027-01-01T20:40:47.963Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21GQlRETjRURzF2T0RGQ1JrUXdWVTVrVUhkRGIwRRAB",
+  "id": "Ci9DQUlRQUNvZENodHljRjlvT21Gdk5GTTRjV0pGZVV0MFdIUTBSRkpwVXpoUFJsRRAB",
   "date": "2027-01-01",
-  "author": "ZOICA CANDIT"
+  "author": "Rebecca Pressnitz"
  },
  "runs": [
+  {
+   "at": "2027-01-01T20:40:47.963Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2027-01-01T12:48:04.592Z",
    "new": 1,
@@ -244,12 +250,6 @@
    "new": 4,
    "seen": 5,
    "reachedMark": true
-  },
-  {
-   "at": "2026-12-18T18:45:38.474Z",
-   "new": 4,
-   "seen": 5,
-   "reachedMark": false
   }
  ]
 }
