@@ -1,16 +1,22 @@
 {
- "lastRun": "2027-01-01T20:40:47.963Z",
+ "lastRun": "2027-01-02T01:42:58.708Z",
  "lastNew": 1,
  "lastSeen": 5,
  "reachedMark": true,
  "error": null,
  "backfilled": true,
  "mark": {
-  "id": "Ci9DQUlRQUNvZENodHljRjlvT21Gdk5GTTRjV0pGZVV0MFdIUTBSRkpwVXpoUFJsRRAB",
-  "date": "2027-01-01",
-  "author": "Rebecca Pressnitz"
+  "id": "ChdDSUhNMG9nS0VJQ0FnSUNRMy12Yl9RRRAB",
+  "date": "2027-01-02",
+  "author": "Vlady"
  },
  "runs": [
+  {
+   "at": "2027-01-02T01:42:58.708Z",
+   "new": 1,
+   "seen": 5,
+   "reachedMark": true
+  },
   {
    "at": "2027-01-01T20:40:47.963Z",
    "new": 1,
@@ -242,12 +248,6 @@
   {
    "at": "2026-12-18T23:49:20.747Z",
    "new": 2,
-   "seen": 5,
-   "reachedMark": true
-  },
-  {
-   "at": "2026-12-18T20:16:45.203Z",
-   "new": 4,
    "seen": 5,
    "reachedMark": true
   }
